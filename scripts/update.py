@@ -67,7 +67,10 @@ def financials(sym, etf):
     if etf:
         add("规模", money(info.get("totalAssets"), cur))
         add("费用率", plain_pct(info.get("netExpenseRatio", 0) / 100 if info.get("netExpenseRatio") else None, 2))
-        add("年初至今", pct(info.get("ytdReturn")))
+        ytd = info.get("ytdReturn")
+        if ytd is not None:
+            ytd = float(ytd)
+            add("年初至今", f"{ytd:+.1f}%" if abs(ytd) > 1.5 else f"{ytd * 100:+.1f}%")
         return fin, None
     add("市值", money(info.get("marketCap"), cur))
     add("营收增速", pct(info.get("revenueGrowth")))
@@ -96,7 +99,7 @@ def financials(sym, etf):
             earnings = str(d)[:10]
     except Exception:
         pass
-    return fin[:9], earnings
+    return fin[:12], earnings
 
 
 def stocktwits(sym):
