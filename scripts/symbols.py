@@ -1,0 +1,3 @@
+US = [('CRWD', 'CrowdStrike'), ('PANW', 'Palo Alto Networks'), ('FTNT', 'Fortinet'), ('ZS', 'Zscaler'), ('NET', 'Cloudflare'), ('RBRK', 'Rubrik'), ('S', 'SentinelOne'), ('OKTA', 'Okta'), ('CHKP', 'Check Point'), ('TENB', 'Tenable'), ('QLYS', 'Qualys'), ('RPD', 'Rapid7'), ('VRNS', 'Varonis'), ('CIBR', 'First Trust 网安 ETF'), ('HACK', 'Amplify 网安 ETF'), ('BUG', 'Global X 网安 ETF')]
+JP = [('9449.T', 'GMOインターネットグループ'), ('4784.T', 'GMOインターネット'), ('3769.T', 'GMOペイメントゲートウェイ'), ('3788.T', 'GMOグローバルサイン・HD'), ('4051.T', 'GMOフィナンシャルゲート'), ('3633.T', 'GMOペパボ'), ('7177.T', 'GMOフィナンシャルHD'), ('5250.T', 'GMOプライム・ストラテジー'), ('3695.T', 'GMOプロダクトプラットフォーム'), ('415A.T', 'GMO TECHホールディングス'), ('6180.T', 'GMOメディア'), ('410A.T', 'GMOコマース')]
+ETF = {"CIBR", "HACK", "BUG"}
