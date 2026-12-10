@@ -1,11 +1,11 @@
 {
- "generatedAt": "2026-12-10 18:58 JST",
+ "generatedAt": "2026-12-11 07:24 JST",
  "stocks": {
   "CRWD": {
    "fin": [
     {
      "k": "市值",
-     "v": "$253.9B"
+     "v": "$241.7B"
     },
     {
      "k": "营收增速",
@@ -29,38 +29,46 @@
     },
     {
      "k": "PER",
-     "v": "2053.1x"
+     "v": "1954.8x"
     },
     {
      "k": "Fwd PER",
-     "v": "148.5x"
+     "v": "141.4x"
     },
     {
      "k": "PSR",
-     "v": "44.2x"
+     "v": "42.1x"
     },
     {
      "k": "PBR",
-     "v": "42.9x"
+     "v": "40.9x"
     }
    ],
    "finNote": "最近 12 个月",
    "earningsDate": "2027-03-02",
    "sentiment": {
     "bull": 6,
-    "bear": 3,
+    "bear": 5,
     "n": 30,
     "source": "Stocktwits",
-    "summary": ""
+    "summary": "本周讨论聚焦NSA后量子加密提醒带动反弹及收购Zscaler；多方看好协同与目标价上调，空方担忧估值过高与整合风险。"
    },
-   "pros": [],
-   "cons": []
+   "pros": [
+    "三家券商目标价上调至300美元",
+    "收购Zscaler拓展网络安全",
+    "后量子加密迁移需求受关注"
+   ],
+   "cons": [
+    "远期市盈率约205倍估值高",
+    "12月7日随科技股大跌约8%",
+    "CEO等内部人持续减持"
+   ]
   },
   "PANW": {
    "fin": [
     {
      "k": "市值",
-     "v": "$374.3B"
+     "v": "$360.5B"
     },
     {
      "k": "营收增速",
@@ -84,38 +92,46 @@
     },
     {
      "k": "PER",
-     "v": "828.9x"
+     "v": "798.4x"
     },
     {
      "k": "Fwd PER",
-     "v": "92.6x"
+     "v": "89.2x"
     },
     {
      "k": "PSR",
-     "v": "30.1x"
+     "v": "29.0x"
     },
     {
      "k": "PBR",
-     "v": "13.0x"
+     "v": "12.5x"
     }
    ],
    "finNote": "最近 12 个月",
    "earningsDate": "2027-02-16",
    "sentiment": {
-    "bull": 3,
-    "bear": 12,
+    "bull": 5,
+    "bear": 5,
     "n": 30,
     "source": "Stocktwits",
-    "summary": ""
+    "summary": "NSA后量子加密提醒推动股价逼近52周高点；多方看好平台化与ARR高增长，空方担忧百倍估值与GAAP利润下滑。"
    },
-   "pros": [],
-   "cons": []
+   "pros": [
+    "NGS ARR同比增长66%",
+    "12月3日单日涨约14%",
+    "全年营收指引增26-27%"
+   ],
+   "cons": [
+    "远期市盈率超100倍",
+    "GAAP营业利润同比大降",
+    "全股票收购带来股权稀释"
+   ]
   },
   "FTNT": {
    "fin": [
     {
      "k": "市值",
-     "v": "$129.2B"
+     "v": "$125.9B"
     },
     {
      "k": "营收增速",
@@ -139,38 +155,46 @@
     },
     {
      "k": "PER",
-     "v": "57.5x"
+     "v": "53.7x"
     },
     {
      "k": "Fwd PER",
-     "v": "45.1x"
+     "v": "43.9x"
     },
     {
      "k": "PSR",
-     "v": "16.4x"
+     "v": "16.0x"
     },
     {
      "k": "PBR",
-     "v": "57.5x"
+     "v": "56.0x"
     }
    ],
    "finNote": "最近 12 个月",
    "earningsDate": "2027-02-04",
    "sentiment": {
-    "bull": 9,
+    "bull": 8,
     "bear": 1,
     "n": 30,
     "source": "Stocktwits",
-    "summary": ""
+    "summary": "后量子加密主题带动12月3日与8日大涨；多方看好产品收入增长与账单指引上调，空方担忧零部件交期与涨幅过急。"
    },
-   "pros": [],
-   "cons": []
+   "pros": [
+    "12月8日盘中涨约8%",
+    "Q3产品收入同比增37%",
+    "年内第三次上调账单指引"
+   ],
+   "cons": [
+    "管理层称部分零部件交期变长",
+    "近一月涨超50%回调风险高",
+    "Q3财报次日曾跌约20%"
+   ]
   },
   "ZS": {
    "fin": [
     {
      "k": "市值",
-     "v": "$45.1B"
+     "v": "$43.1B"
     },
     {
      "k": "营收增速",
@@ -194,34 +218,42 @@
     },
     {
      "k": "Fwd PER",
-     "v": "48.4x"
+     "v": "46.1x"
     },
     {
      "k": "PSR",
-     "v": "12.8x"
+     "v": "12.3x"
     },
     {
      "k": "PBR",
-     "v": "16.1x"
+     "v": "15.4x"
     }
    ],
    "finNote": "最近 12 个月",
    "earningsDate": "2027-02-25",
    "sentiment": {
-    "bull": 5,
+    "bull": 6,
     "bear": 1,
     "n": 30,
     "source": "Stocktwits",
-    "summary": ""
+    "summary": "本周讨论围绕被CrowdStrike全股票收购；Q1营收增20%、撤回指引并取消电话会，股价随CRWD换股比例波动。"
    },
-   "pros": [],
-   "cons": []
+   "pros": [
+    "1股换1.135股CRWD",
+    "Q1营收9.49亿美元增20%",
+    "自由现金流4.17亿美元"
+   ],
+   "cons": [
+    "撤回业绩指引不再给展望",
+    "GAAP净亏损扩大至2740万",
+    "自由现金流率由52%降至44%"
+   ]
   },
   "NET": {
    "fin": [
     {
      "k": "市值",
-     "v": "$125.3B"
+     "v": "$118.6B"
     },
     {
      "k": "营收增速",
@@ -245,34 +277,42 @@
     },
     {
      "k": "Fwd PER",
-     "v": "187.0x"
+     "v": "177.0x"
     },
     {
      "k": "PSR",
-     "v": "45.8x"
+     "v": "43.4x"
     },
     {
      "k": "PBR",
-     "v": "85.5x"
+     "v": "80.9x"
     }
    ],
    "finNote": "最近 12 个月",
    "earningsDate": "2027-02-09",
    "sentiment": {
-    "bull": 5,
-    "bear": 14,
+    "bull": 9,
+    "bear": 9,
     "n": 30,
     "source": "Stocktwits",
-    "summary": ""
+    "summary": "后量子安全目标提前至2027年带动大涨后回落；多方看好营收增39%与留存率提升，空方担忧毛利率下滑与高估值。"
    },
-   "pros": [],
-   "cons": []
+   "pros": [
+    "Q3营收增39%近四年最快",
+    "净留存率升至122%",
+    "12月3日单日涨13.2%"
+   ],
+   "cons": [
+    "非GAAP毛利率降至72.4%",
+    "12月7日自高点回落5.7%",
+    "估值远高于Akamai"
+   ]
   },
   "RBRK": {
    "fin": [
     {
      "k": "市值",
-     "v": "$22.9B"
+     "v": "$22.0B"
     },
     {
      "k": "营收增速",
@@ -292,24 +332,32 @@
     },
     {
      "k": "Fwd PER",
-     "v": "126.1x"
+     "v": "121.0x"
     },
     {
      "k": "PSR",
-     "v": "13.9x"
+     "v": "13.3x"
     }
    ],
    "finNote": "最近 12 个月",
    "earningsDate": "2027-03-11",
    "sentiment": {
-    "bull": 6,
+    "bull": 5,
     "bear": 3,
     "n": 30,
     "source": "Stocktwits",
-    "summary": ""
+    "summary": "月初财报超预期但Q4指引偏弱、净新增ARR不及买方预期致大跌；多方看好ARR增32%，空方担忧增速放缓。"
    },
-   "pros": [],
-   "cons": []
+   "pros": [
+    "订阅ARR同比增32%",
+    "Q3每股收益0.27美元超预期",
+    "Mizuho看好身份恢复新品"
+   ],
+   "cons": [
+    "Q4营收指引低于Q3实际",
+    "多家券商下调目标价",
+    "CIBC下调评级至中性"
+   ]
   },
   "S": {
    "fin": [
@@ -339,7 +387,7 @@
     },
     {
      "k": "Fwd PER",
-     "v": "69.7x"
+     "v": "69.3x"
     },
     {
      "k": "PSR",
@@ -347,26 +395,34 @@
     },
     {
      "k": "PBR",
-     "v": "7.7x"
+     "v": "7.6x"
     }
    ],
    "finNote": "最近 12 个月",
    "earningsDate": "2027-03-11",
    "sentiment": {
-    "bull": 7,
-    "bear": 10,
+    "bull": 15,
+    "bear": 7,
     "n": 30,
     "source": "Stocktwits",
-    "summary": ""
+    "summary": "Q3连续第三季超预期并上调全年指引带动大涨；多方看好利润率与RPO增68%，空方担忧ARR增速放缓与稀释。"
    },
-   "pros": [],
-   "cons": []
+   "pros": [
+    "非GAAP营业利润率14.4%",
+    "RPO同比增68%至22亿",
+    "新获3亿美元回购授权"
+   ],
+   "cons": [
+    "ARR增速连降至21%",
+    "毛利率降至77.3%",
+    "可转债带来稀释压力"
+   ]
   },
   "OKTA": {
    "fin": [
     {
      "k": "市值",
-     "v": "$36.5B"
+     "v": "$34.3B"
     },
     {
      "k": "营收增速",
@@ -390,19 +446,19 @@
     },
     {
      "k": "PER",
-     "v": "93.1x"
+     "v": "87.6x"
     },
     {
      "k": "Fwd PER",
-     "v": "47.6x"
+     "v": "44.8x"
     },
     {
      "k": "PSR",
-     "v": "11.5x"
+     "v": "10.9x"
     },
     {
      "k": "PBR",
-     "v": "5.2x"
+     "v": "4.9x"
     }
    ],
    "finNote": "最近 12 个月",
@@ -412,16 +468,24 @@
     "bear": 6,
     "n": 30,
     "source": "Stocktwits",
-    "summary": ""
+    "summary": "12/2财报营收与EPS均超预期，但Q4盈利指引低于预期致股价大跌；多方看大单与AI代理，空方担忧指引保守。"
    },
-   "pros": [],
-   "cons": []
+   "pros": [
+    "Q3营收增12%超预期",
+    "两笔财富100强纪录大单",
+    "多家券商上调目标价"
+   ],
+   "cons": [
+    "Q4 EPS指引低于共识",
+    "财报后股价跌超7%",
+    "AI代理营收时点不明"
+   ]
   },
   "CHKP": {
    "fin": [
     {
      "k": "市值",
-     "v": "$17.9B"
+     "v": "$17.5B"
     },
     {
      "k": "营收增速",
@@ -445,19 +509,19 @@
     },
     {
      "k": "PER",
-     "v": "20.7x"
+     "v": "20.2x"
     },
     {
      "k": "Fwd PER",
-     "v": "15.9x"
+     "v": "15.5x"
     },
     {
      "k": "PSR",
-     "v": "6.5x"
+     "v": "6.3x"
     },
     {
      "k": "PBR",
-     "v": "6.7x"
+     "v": "6.6x"
     }
    ],
    "finNote": "最近 12 个月",
@@ -465,18 +529,26 @@
    "sentiment": {
     "bull": 0,
     "bear": 0,
-    "n": 7,
+    "n": 5,
     "source": "Stocktwits",
-    "summary": ""
+    "summary": "本周无重大新闻，焦点仍是Q3营收降1%不及预期；多方看订阅增11%和回购，空方忧复苏慢、遭TD Cowen下调。"
    },
-   "pros": [],
-   "cons": []
+   "pros": [
+    "安全订阅收入增11%",
+    "CEO称营收已触底",
+    "季内回购约3.25亿美元"
+   ],
+   "cons": [
+    "Q3营收同比降1%",
+    "TD Cowen下调评级",
+    "CEO称复苏慢于预期"
+   ]
   },
   "TENB": {
    "fin": [
     {
      "k": "市值",
-     "v": "$5.8B"
+     "v": "$5.6B"
     },
     {
      "k": "营收增速",
@@ -500,15 +572,15 @@
     },
     {
      "k": "PER",
-     "v": "460.8x"
+     "v": "444.4x"
     },
     {
      "k": "Fwd PER",
-     "v": "22.4x"
+     "v": "21.6x"
     },
     {
      "k": "PSR",
-     "v": "5.4x"
+     "v": "5.2x"
     }
    ],
    "finNote": "最近 12 个月",
@@ -516,18 +588,26 @@
    "sentiment": {
     "bull": 2,
     "bear": 0,
-    "n": 25,
+    "n": 21,
     "source": "Stocktwits",
-    "summary": ""
+    "summary": "本周CFO等出席UBS、富国、巴克莱会议；多方看Q3增速回升、四度上调全年指引，空方忧Q4增速放缓、估值已高。"
    },
-   "pros": [],
-   "cons": []
+   "pros": [
+    "Q3营收增9.5%再加速",
+    "全年指引第四次上调",
+    "平台产品占新业务59%"
+   ],
+   "cons": [
+    "Q4指引增速放缓至约7%",
+    "新增大客户数下降",
+    "毛利率降至81.5%"
+   ]
   },
   "QLYS": {
    "fin": [
     {
      "k": "市值",
-     "v": "$8.5B"
+     "v": "$8.0B"
     },
     {
      "k": "营收增速",
@@ -551,32 +631,40 @@
     },
     {
      "k": "PER",
-     "v": "41.9x"
+     "v": "39.5x"
     },
     {
      "k": "Fwd PER",
-     "v": "27.7x"
+     "v": "26.2x"
     },
     {
      "k": "PSR",
-     "v": "11.7x"
+     "v": "11.1x"
     },
     {
      "k": "PBR",
-     "v": "13.1x"
+     "v": "12.3x"
     }
    ],
    "finNote": "最近 12 个月",
    "earningsDate": "2027-02-02",
    "sentiment": {
-    "bull": 2,
+    "bull": 1,
     "bear": 0,
-    "n": 15,
+    "n": 10,
     "source": "Stocktwits",
-    "summary": ""
+    "summary": "本周新闻较少，讨论仍围绕Q3超预期并上调全年指引；空方关注Q4账单指引仅约8%，管理层称短期难加速。"
    },
-   "pros": [],
-   "cons": []
+   "pros": [
+    "Q3 EPS超预期并上调指引",
+    "经营现金流增13%",
+    "50万美元以上客户增15%"
+   ],
+   "cons": [
+    "Q4账单增速指引约8%",
+    "财报后一周跌约13%",
+    "管理层称难短期提速"
+   ]
   },
   "RPD": {
    "fin": [
@@ -606,11 +694,11 @@
     },
     {
      "k": "PER",
-     "v": "73.3x"
+     "v": "74.1x"
     },
     {
      "k": "Fwd PER",
-     "v": "9.2x"
+     "v": "9.3x"
     },
     {
      "k": "PSR",
@@ -618,7 +706,7 @@
     },
     {
      "k": "PBR",
-     "v": "5.2x"
+     "v": "5.3x"
     }
    ],
    "finNote": "最近 12 个月",
@@ -626,18 +714,26 @@
    "sentiment": {
     "bull": 2,
     "bear": 0,
-    "n": 7,
+    "n": 6,
     "source": "Stocktwits",
-    "summary": ""
+    "summary": "本周无重大新闻，焦点仍是Q3盈利大超预期、股价曾涨17%；空方指营收与ARR同比下滑、账单不及预期。"
    },
-   "pros": [],
-   "cons": []
+   "pros": [
+    "Q3调整后EPS大超预期",
+    "全年EPS指引上调",
+    "客户数增至1.18万"
+   ],
+   "cons": [
+    "营收与ARR同比下滑",
+    "账单降5.8%不及预期",
+    "Q4营收指引降约4%"
+   ]
   },
   "VRNS": {
    "fin": [
     {
      "k": "市值",
-     "v": "$5.8B"
+     "v": "$5.7B"
     },
     {
      "k": "营收增速",
@@ -661,15 +757,15 @@
     },
     {
      "k": "Fwd PER",
-     "v": "116.9x"
+     "v": "116.1x"
     },
     {
      "k": "PSR",
-     "v": "8.1x"
+     "v": "8.0x"
     },
     {
      "k": "PBR",
-     "v": "13.3x"
+     "v": "13.2x"
     }
    ],
    "finNote": "最近 12 个月",
@@ -677,12 +773,20 @@
    "sentiment": {
     "bull": 1,
     "bear": 0,
-    "n": 4,
+    "n": 6,
     "source": "Stocktwits",
-    "summary": ""
+    "summary": "本周无重大新闻，已同意被Proofpoint以每股49.75美元现金收购，预计2027上半年完成，尚需股东与监管批准。"
    },
-   "pros": [],
-   "cons": []
+   "pros": [
+    "收购价较传闻前溢价52%",
+    "SaaS ARR同比增42%",
+    "董事会一致支持交易"
+   ],
+   "cons": [
+    "股价上行被收购价封顶",
+    "需股东及监管批准",
+    "GAAP经营亏损扩大"
+   ]
   },
   "CIBR": {
    "fin": [
@@ -768,7 +872,7 @@
     },
     {
      "k": "PER",
-     "v": "15.6x"
+     "v": "15.9x"
     },
     {
      "k": "Fwd PER",
@@ -791,13 +895,20 @@
    "earningsDate": "2027-02-11",
    "sentiment": {
     "bull": 6,
-    "bear": 9,
-    "n": 15,
+    "bear": 10,
+    "n": 16,
     "source": "Yahoo!ファイナンス掲示板",
-    "summary": ""
+    "summary": "本周话题仍是集团连发安全事件：云服务遭入侵、ロリポップ泄露51万条；空方忧补偿费用与信任受损。"
    },
-   "pros": [],
-   "cons": []
+   "pros": [
+    "设社外董事主导的检证组织",
+    "承诺补偿FX不正交易损失"
+   ],
+   "cons": [
+    "补偿申请约30.5亿日元",
+    "高层承认漏洞早被指出未修",
+    "ロリポップ平文密码泄露"
+   ]
   },
   "4784.T": {
    "fin": [
@@ -845,14 +956,21 @@
    "finNote": "最近 12 个月",
    "earningsDate": null,
    "sentiment": {
-    "bull": 10,
-    "bear": 6,
-    "n": 16,
+    "bull": 11,
+    "bear": 7,
+    "n": 18,
     "source": "Yahoo!ファイナンス掲示板",
-    "summary": ""
+    "summary": "本周焦点仍是お名前.com桌面云遭入侵的补偿进展；多方看3Q营业利润增32.6%，空方担忧补偿费用与客户流失。"
    },
-   "pros": [],
-   "cons": []
+   "pros": [
+    "3Q营业利润增32.6%",
+    "GPU云服务贡献利润"
+   ],
+   "cons": [
+    "补偿申请约30.5亿日元",
+    "补偿费用计入第四季度",
+    "事件后股价单日跌近15%"
+   ]
   },
   "3769.T": {
    "fin": [
@@ -908,10 +1026,18 @@
     "bear": 10,
     "n": 18,
     "source": "Yahoo!ファイナンス掲示板",
-    "summary": ""
+    "summary": "本周有CDP气候A级与请求书卡付API等消息；多方看营业利润增20%及下期增17%，空方担忧增速放缓与集团安全事件。"
    },
-   "pros": [],
-   "cons": []
+   "pros": [
+    "FY26营业利润增20.1%",
+    "下期营业利润目标增17%",
+    "连续两年入选CDP A名单"
+   ],
+   "cons": [
+    "下期利润增速低于本期",
+    "ライフカード相关功能遭入侵",
+    "EC物贩增速放缓至约3%"
+   ]
   },
   "3788.T": {
    "fin": [
@@ -959,14 +1085,22 @@
    "finNote": "最近 12 个月",
    "earningsDate": null,
    "sentiment": {
-    "bull": 5,
-    "bear": 6,
-    "n": 11,
+    "bull": 6,
+    "bear": 10,
+    "n": 16,
     "source": "Yahoo!ファイナンス掲示板",
-    "summary": ""
+    "summary": "本周社长对谈AI×认证战略，并公布增配至74.35日元；多方看3Q增收增益，空方担忧TrustLogin泄露与集团信任。"
    },
-   "pros": [],
-   "cons": []
+   "pros": [
+    "年度股息预增至74.35日元",
+    "3Q累计增收增益",
+    "布局AI代理认证需求"
+   ],
+   "cons": [
+    "TrustLogin文件曾外泄",
+    "集团事件后股价曾急跌",
+    "市值小、流动性偏低"
+   ]
   },
   "4051.T": {
    "fin": [
@@ -1022,10 +1156,18 @@
     "bear": 10,
     "n": 12,
     "source": "Yahoo!ファイナンス掲示板",
-    "summary": ""
+    "summary": "近期焦点为FY26决算与新股东回报方针；多方看营业利润增30%及增配至158日元，空方担忧下期营收仅增0.9%。"
    },
-   "pros": [],
-   "cons": []
+   "pros": [
+    "FY26营业利润增30.4%",
+    "下期预增配至158日元",
+    "设DOE10%下限"
+   ],
+   "cons": [
+    "下期营收仅增0.9%",
+    "大型项目提前致基数高",
+    "集团安全事件引关注"
+   ]
   },
   "3633.T": {
    "fin": [
@@ -1077,10 +1219,17 @@
     "bear": 15,
     "n": 28,
     "source": "Yahoo!ファイナンス掲示板",
-    "summary": ""
+    "summary": "本周焦点为ロリポップ泄露51万条客户信息含平文密码；多方看控股化及与MakeShop整合，空方忧信任受损与客户流失。"
    },
-   "pros": [],
-   "cons": []
+   "pros": [
+    "将改为控股公司体制",
+    "启动与MakeShop整合协商"
+   ],
+   "cons": [
+    "51.6万条客户信息泄露",
+    "约11.8万条平文密码外泄",
+    "整合尚未决定可能破局"
+   ]
   },
   "7177.T": {
    "fin": [
@@ -1106,7 +1255,7 @@
     },
     {
      "k": "PER",
-     "v": "11.6x"
+     "v": "11.5x"
     },
     {
      "k": "PSR",
@@ -1128,10 +1277,18 @@
     "bear": 5,
     "n": 15,
     "source": "Yahoo!ファイナンス掲示板",
-    "summary": ""
+    "summary": "多方看3Q累计业绩创新高、上调股息；空方担忧姊妹公司云服务被入侵致客户流失及加密资产业务下滑。"
    },
-   "pros": [],
-   "cons": []
+   "pros": [
+    "1-9月营收利润创历史新高",
+    "全年股息预期上调至68.6日元",
+    "CFD与利息收入增长强劲"
+   ],
+   "cons": [
+    "云服务入侵致销户与资金流出",
+    "加密资产业务收益下滑",
+    "泰国证券债权回收延迟"
+   ]
   },
   "5250.T": {
    "fin": [
@@ -1175,14 +1332,20 @@
    "finNote": "最近 12 个月",
    "earningsDate": null,
    "sentiment": {
-    "bull": 13,
+    "bull": 12,
     "bear": 8,
-    "n": 21,
+    "n": 20,
     "source": "Yahoo!ファイナンス掲示板",
-    "summary": ""
+    "summary": "近期少有新消息，焦点仍是7月上半期经常利润减7%；变更决算期后全年目标7200万日元，PER约68倍。"
    },
-   "pros": [],
-   "cons": []
+   "pros": [
+    "上半期营收同比增8.8%",
+    "全年股息预期22日元"
+   ],
+   "cons": [
+    "上半期经常利润同比减7.2%",
+    "PER约68倍估值较高"
+   ]
   },
   "3695.T": {
    "fin": [
@@ -1234,10 +1397,15 @@
     "bear": 4,
     "n": 10,
     "source": "Yahoo!ファイナンス掲示板",
-    "summary": ""
+    "summary": "11月公布3Q：累计营收减16%但营业利润增156%，净利润已超全年预期；隐忧在营收下滑。"
    },
-   "pros": [],
-   "cons": []
+   "pros": [
+    "1-9月营业利润增156%",
+    "净利润已超全年预期"
+   ],
+   "cons": [
+    "1-9月营收同比减16.3%"
+   ]
   },
   "415A.T": {
    "fin": [
@@ -1277,10 +1445,18 @@
     "bear": 21,
     "n": 33,
     "source": "Yahoo!ファイナンス掲示板",
-    "summary": ""
+    "summary": "11月公布3Q：营业利润增10.6%、经常利润增25%，但营收减7.6%，第4季需约32亿日元营收才达标。"
    },
-   "pros": [],
-   "cons": []
+   "pros": [
+    "1-9月营业利润增10.6%",
+    "经常利润同比增24.8%",
+    "营业利润进度达82%"
+   ],
+   "cons": [
+    "1-9月营收同比减7.6%",
+    "全年营收目标需Q4大幅冲刺",
+    "净利润因上年基数高减76%"
+   ]
   },
   "6180.T": {
    "fin": [
@@ -1328,10 +1504,17 @@
     "bear": 4,
     "n": 10,
     "source": "Yahoo!ファイナンス掲示板",
-    "summary": ""
+    "summary": "12月初连发AI检索计测、MCP服务器等新品；多方看存量收入增68%，空方担忧全年经常利润下修至减38%。"
    },
-   "pros": [],
-   "cons": []
+   "pros": [
+    "存量型收入同比增68.2%",
+    "推出AI检索引用计测服务",
+    "预约系统导入超1000间"
+   ],
+   "cons": [
+    "全年经常利润下修为减38%",
+    "上半期经常利润减37%"
+   ]
   },
   "410A.T": {
    "fin": [
@@ -1375,11 +1558,152 @@
     "bear": 8,
     "n": 22,
     "source": "Yahoo!ファイナンス掲示板",
-    "summary": ""
+    "summary": "11月第3次上调业绩与股息，营业利润10亿目标提前一年；风险在于并购整合与自有资本比率降至40.8%。"
    },
-   "pros": [],
-   "cons": []
+   "pros": [
+    "年内第3次上调业绩预期",
+    "股息预期升至53.01日元",
+    "1-9月营收增35%创新高"
+   ],
+   "cons": [
+    "自有资本比率降至40.8%",
+    "并表带来商誉摊销等费用",
+    "母公司遭入侵或有轻微影响"
+   ]
   }
  },
- "events": []
+ "events": [
+  {
+   "date": "2026-11-17",
+   "title": "楽天证券遭未授权访问，最多约1125万账户信息或泄露",
+   "type": "安全事件",
+   "url": "https://scan.netsecurity.ne.jp/article/2026/11/20/56863.html",
+   "symbols": []
+  },
+  {
+   "date": "2026-11-19",
+   "title": "Palo Alto拟以45亿美元全股票收购AI公司Applied Compute",
+   "type": "并购融资",
+   "url": "https://csoonline.com/article/4250669/palo-alto-networks-bets-4-5b-on-enterprise-ai-with-applied-compute-acquisition.html",
+   "symbols": [
+    "PANW"
+   ]
+  },
+  {
+   "date": "2026-11-19",
+   "title": "勒索团伙n0n泄露Visa、万事达、摩根大通部分客户数据",
+   "type": "安全事件",
+   "url": "https://www.pymnts.com/cybersecurity/2026/visa-mastercard-and-jpmorgan-customer-data-leaked-in-breach/",
+   "symbols": []
+  },
+  {
+   "date": "2026-11-23",
+   "title": "CrowdStrike宣布以约439亿美元全股票收购Zscaler",
+   "type": "并购融资",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001713683/000119312526471211/d115803dex991.htm",
+   "symbols": [
+    "CRWD",
+    "ZS"
+   ]
+  },
+  {
+   "date": "2026-11-23",
+   "title": "CrowdStrike Q3财报：营收15.8亿美元增28%，上调全年指引",
+   "type": "财报",
+   "url": "https://www.vermoegenszentrum.ch/en/stock-exchange-and-markets/news/crowdstrike-swings-q3-fy27-net-profit-usd-2486-million-q3-fy27",
+   "symbols": [
+    "CRWD"
+   ]
+  },
+  {
+   "date": "2026-11-23",
+   "title": "Zscaler Q1财报：营收9.49亿美元增20%，因被收购撤回指引",
+   "type": "财报",
+   "url": "https://finviz.com/news/425987/zscaler-announces-first-quarter-fiscal-year-2027-financial-results",
+   "symbols": [
+    "ZS"
+   ]
+  },
+  {
+   "date": "2026-11-27",
+   "title": "GMO Pepabo旗下ロリポップ泄露约51.6万条客户信息",
+   "type": "安全事件",
+   "url": "https://scan.netsecurity.ne.jp/article/2026/12/08/56989.html",
+   "symbols": [
+    "3633.T",
+    "9449.T"
+   ]
+  },
+  {
+   "date": "2026-11-30",
+   "title": "Rubrik季度营收4.615亿美元增32%，上调全年指引",
+   "type": "财报",
+   "url": "https://finviz.com/news/430256/five-security-and-software-reports-five-raised-outlooks-this-week",
+   "symbols": [
+    "RBRK"
+   ]
+  },
+  {
+   "date": "2026-12-02",
+   "title": "Okta季度营收8.34亿美元增12%，上调全年营收与EPS指引",
+   "type": "财报",
+   "url": "https://finviz.com/news/428822/okta-announces-third-quarter-fiscal-year-2027-financial-results",
+   "symbols": [
+    "OKTA"
+   ]
+  },
+  {
+   "date": "2026-12-02",
+   "title": "NSA等发布后量子加密迁移提醒，网安股次日普涨",
+   "type": "其他",
+   "url": "https://www.tikr.com/blog/palo-alto-networks-is-up-154-in-2026-as-the-nsa-pushes-post-quantum-encryption",
+   "symbols": [
+    "PANW",
+    "FTNT",
+    "NET",
+    "CRWD"
+   ]
+  },
+  {
+   "date": "2026-12-03",
+   "title": "SentinelOne季度营收3.147亿美元增22%，宣布3亿美元回购",
+   "type": "财报",
+   "url": "https://finviz.com/news/430256/five-security-and-software-reports-five-raised-outlooks-this-week",
+   "symbols": [
+    "S"
+   ]
+  },
+  {
+   "date": "2026-12-07",
+   "title": "Exchange零日漏洞CVE-2026-145693遭在野利用，暂无补丁",
+   "type": "安全事件",
+   "url": "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html",
+   "symbols": []
+  },
+  {
+   "date": "2026-12-08",
+   "title": "微软12月补丁日修复1314个漏洞，含4个零日",
+   "type": "安全事件",
+   "url": "https://www.crowdstrike.com/en-us/blog/patch-tuesday-analysis-december-2026/",
+   "symbols": []
+  },
+  {
+   "date": "2026-12-08",
+   "title": "Check Point：11月勒索攻击达1123起创纪录，n0n居首",
+   "type": "其他",
+   "url": "https://blog.checkpoint.com/security/november-2026-cyber-threat-landscape-record-ransomware-rising-genai-risk-and-n0n-taking-the-top-spot",
+   "symbols": [
+    "CHKP"
+   ]
+  },
+  {
+   "date": "2026-12-09",
+   "title": "FortiManager零日CVE-2026-147577遭在野利用",
+   "type": "安全事件",
+   "url": "https://breachnews.com/cyber-attacks/fortinet-fortimanager-fortianalyzer-zero-day-cve-2026-147577/",
+   "symbols": [
+    "FTNT"
+   ]
+  }
+ ]
 }
