@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-13 07:21 JST",
+ "generatedAt": "2026-12-14 07:23 JST",
  "stocks": {
   "CRWD": {
    "fin": [
@@ -47,11 +47,11 @@
    "finNote": "最近 12 个月",
    "earningsDate": "2027-03-02",
    "sentiment": {
-    "bull": 8,
-    "bear": 4,
+    "bull": 7,
+    "bear": 3,
     "n": 30,
     "source": "Stocktwits",
-    "summary": "本周跌13.4%，Burry做空、Cramer减持；多方看Jefferies目标价300美元，空方忧估值与收购稀释。"
+    "summary": "本周跌13.4%；多方看Jefferies目标价300与ARR高增，空方忧估值、Burry做空与Cramer减持。"
    },
    "pros": [
     "Jefferies目标价300",
@@ -61,7 +61,7 @@
    "cons": [
     "本周累计跌13.4%",
     "Burry公开做空CRWD",
-    "收购需长期监管审批"
+    "Cramer俱乐部已减持"
    ]
   },
   "PANW": {
@@ -110,21 +110,21 @@
    "finNote": "最近 12 个月",
    "earningsDate": "2027-02-16",
    "sentiment": {
-    "bull": 4,
-    "bear": 5,
+    "bull": 3,
+    "bear": 4,
     "n": 30,
     "source": "Stocktwits",
-    "summary": "本周跌5.7%，Burry做空、Cramer不追高；多方看Jefferies目标价550美元与营收增39%，空方忧估值。"
+    "summary": "8日创收盘新高后回落，本周跌5.7%；多方看Jefferies目标价550，空方忧估值、Burry做空及董事减持。"
    },
    "pros": [
     "Jefferies目标价550",
     "Q1营收增39%",
-    "NGS ARR同比增长66%"
+    "8日创52周收盘新高"
    ],
    "cons": [
     "Burry公开做空PANW",
-    "本周累计跌5.7%",
-    "远期市盈率约186倍"
+    "PAN-OS漏洞遭在野利用",
+    "董事拟售9.5万股"
    ]
   },
   "FTNT": {
@@ -155,7 +155,7 @@
     },
     {
      "k": "PER",
-     "v": "56.6x"
+     "v": "54.3x"
     },
     {
      "k": "Fwd PER",
@@ -173,11 +173,11 @@
    "finNote": "最近 12 个月",
    "earningsDate": "2027-02-04",
    "sentiment": {
-    "bull": 7,
+    "bull": 5,
     "bear": 1,
     "n": 30,
     "source": "Stocktwits",
-    "summary": "8日无消息涨9.6%、本周仍跌2.9%；多方看后量子需求与Wedbush上调目标价，空方忧零日漏洞与估值。"
+    "summary": "8日涨9.6%但本周仍跌2.9%；多方看后量子需求与账单增29%，空方忧零日入CISA目录、238台防火墙遭入侵。"
    },
    "pros": [
     "Wedbush目标价170",
@@ -185,9 +185,9 @@
     "12月8日大涨9.6%"
    ],
    "cons": [
-    "Mizuho维持减持评级",
-    "FortiManager零日",
-    "市销率超16倍"
+    "零日漏洞入CISA KEV目录",
+    "238台FortiGate遭入侵",
+    "Mizuho维持减持评级"
    ]
   },
   "ZS": {
@@ -236,11 +236,11 @@
     "bear": 0,
     "n": 30,
     "source": "Stocktwits",
-    "summary": "股价随CRWD换股比例波动，本周跌13.1%；多方看合并协同，空方忧监管审批耗时与整合风险。"
+    "summary": "随CRWD换股比例波动，本周跌13.1%；多方看合并协同与新AI代理安全功能，空方忧审批耗时与整合风险。"
    },
    "pros": [
     "1股换1.135股CRWD",
-    "Mizuho上调目标价",
+    "推出AI代理安全新功能",
     "Q1营收增20%"
    ],
    "cons": [
@@ -291,21 +291,21 @@
    "finNote": "最近 12 个月",
    "earningsDate": "2027-02-09",
    "sentiment": {
-    "bull": 3,
-    "bear": 8,
+    "bull": 5,
+    "bear": 9,
     "n": 30,
     "source": "Stocktwits",
-    "summary": "9日传服务中断后公司称运行正常；多方看Jefferies上调至买入与营收增39%，空方忧毛利率下滑与估值。"
+    "summary": "9日跌7%、10日再跌5.4%，公司称服务运行正常；多方看Jefferies升买入、目标价500，空方忧估值与高管减持。"
    },
    "pros": [
-    "Jefferies上调至买入",
-    "Q3营收增39%",
-    "后量子目标提前至2027"
+    "Jefferies升至买入",
+    "目标价升至500美元",
+    "Q3营收增39%"
    ],
    "cons": [
+    "9日单日跌7%",
     "毛利率降至72.4%",
-    "股权激励超自由现金流",
-    "故障传闻致盘后跌4%"
+    "联合创始人减持股票"
    ]
   },
   "RBRK": {
@@ -346,16 +346,16 @@
     "bear": 3,
     "n": 30,
     "source": "Stocktwits",
-    "summary": "1日因Q4指引偏弱跌14%、7日再跌10%；多方看ARR增32%，空方忧增速放缓与约13倍远期市销率。"
+    "summary": "8日发布新品涨8.4%、9日跌8.5%；多方看订阅ARR增32%，空方忧Q4指引偏弱与估值。"
    },
    "pros": [
     "订阅ARR同比增32%",
-    "全年营收预计增31%",
-    "Mizuho看好身份恢复"
+    "Virtual Vault扩展",
+    "全年营收预计增31%"
    ],
    "cons": [
+    "12月9日单日跌8.5%",
     "Q4营收指引环比下滑",
-    "12月7日单日跌10%",
     "远期市销率约13倍"
    ]
   },
@@ -387,7 +387,7 @@
     },
     {
      "k": "Fwd PER",
-     "v": "67.4x"
+     "v": "64.3x"
     },
     {
      "k": "PSR",
@@ -395,7 +395,7 @@
     },
     {
      "k": "PBR",
-     "v": "7.4x"
+     "v": "9.0x"
     }
    ],
    "finNote": "最近 12 个月",
@@ -405,7 +405,7 @@
     "bear": 5,
     "n": 30,
     "source": "Stocktwits",
-    "summary": "Q3连续第三季超预期并上调全年指引带动大涨；多方看好利润率与RPO增68%，空方担忧ARR增速放缓与稀释。"
+    "summary": "8日调整董事会、Insight代表退出；多方看Q3超预期与3亿美元回购，空方忧ARR增速放缓与稀释。"
    },
    "pros": [
     "非GAAP营业利润率14.4%",
@@ -446,11 +446,11 @@
     },
     {
      "k": "PER",
-     "v": "106.2x"
+     "v": "87.3x"
     },
     {
      "k": "Fwd PER",
-     "v": "43.9x"
+     "v": "44.6x"
     },
     {
      "k": "PSR",
@@ -458,7 +458,7 @@
     },
     {
      "k": "PBR",
-     "v": "4.8x"
+     "v": "4.9x"
     }
    ],
    "finNote": "最近 12 个月",
@@ -468,15 +468,15 @@
     "bear": 4,
     "n": 30,
     "source": "Stocktwits",
-    "summary": "7日跌8.6%、8日随SailPoint财报反弹；多方看身份安全需求与上调指引，空方忧约49倍远期市盈率。"
+    "summary": "8日随板块及SailPoint财报涨7.1%，收复前日跌幅；Stocktwits散户偏空，多方看上调指引，空方忧估值。"
    },
    "pros": [
-    "SailPoint提振身份板块",
     "营收增12%上调指引",
+    "12月8日反弹7.1%",
     "签下史上最大两笔订单"
    ],
    "cons": [
-    "12月7日单日跌8.6%",
+    "Stocktwits散户情绪偏空",
     "约49倍远期市盈率",
     "CEO称AI产品仍处早期"
    ]
@@ -531,12 +531,12 @@
     "bear": 0,
     "n": 3,
     "source": "Stocktwits",
-    "summary": "本周Mizuho上调目标价（中性）；多方看订阅增11%和回购，空方忧Q3营收降1%、复苏慢于预期。"
+    "summary": "9日任命Meta首任CISO Guy Rosen为董事；多方看订阅增11%与回购，空方忧Q3营收降1%、复苏偏慢。"
    },
    "pros": [
-    "Mizuho上调目标价",
+    "前Meta CISO加入董事会",
     "安全订阅收入增11%",
-    "季内回购约3.25亿美元"
+    "Mizuho上调目标价"
    ],
    "cons": [
     "Q3营收同比降1%",
@@ -590,7 +590,7 @@
     "bear": 0,
     "n": 16,
     "source": "Stocktwits",
-    "summary": "本周CFO等出席UBS、富国、巴克莱会议；多方看Q3增速回升、四度上调全年指引，空方忧Q4增速放缓、估值已高。"
+    "summary": "8日随板块盘中涨5.3%，本周无公司重大新闻；多方看Q3增速回升、四度上调指引，空方忧Q4增速放缓至约7%。"
    },
    "pros": [
     "Q3营收增9.5%再加速",
@@ -651,18 +651,18 @@
    "sentiment": {
     "bull": 1,
     "bear": 0,
-    "n": 10,
+    "n": 9,
     "source": "Stocktwits",
-    "summary": "本周新闻较少，讨论仍围绕Q3超预期并上调全年指引；空方关注Q4账单指引仅约8%，管理层称短期难加速。"
+    "summary": "截至9日一周涨约19%，属板块带动、无公司公告；多方看上调指引与回购，空方忧订阅增速及约30倍市盈率。"
    },
    "pros": [
-    "Q3 EPS超预期并上调指引",
-    "经营现金流增13%",
-    "50万美元以上客户增15%"
+    "全年营收指引上调",
+    "前三季回购1.86亿美元",
+    "截至9日一周涨约19%"
    ],
    "cons": [
+    "约30倍非GAAP市盈率",
     "Q4账单增速指引约8%",
-    "财报后一周跌约13%",
     "管理层称难短期提速"
    ]
   },
@@ -694,7 +694,7 @@
     },
     {
      "k": "PER",
-     "v": "74.8x"
+     "v": "81.9x"
     },
     {
      "k": "Fwd PER",
@@ -716,7 +716,7 @@
     "bear": 0,
     "n": 7,
     "source": "Stocktwits",
-    "summary": "本周Mizuho上调目标价（中性），焦点仍是Q3盈利大超预期；空方指营收与ARR同比下滑、账单不及预期。"
+    "summary": "8日随板块盘中涨5.8%，10日发布2027安全趋势预测；多方看Q3盈利大超预期，空方指营收与ARR同比下滑。"
    },
    "pros": [
     "Q3调整后EPS大超预期",
@@ -771,21 +771,21 @@
    "finNote": "最近 12 个月",
    "earningsDate": "2027-02-09",
    "sentiment": {
-    "bull": 1,
+    "bull": 0,
     "bear": 0,
-    "n": 4,
+    "n": 3,
     "source": "Stocktwits",
-    "summary": "本周无重大新闻，已同意被Proofpoint以每股49.75美元现金收购，预计2027上半年完成，尚需股东与监管批准。"
+    "summary": "ISS与GL建议支持Proofpoint收购，22日股东会表决；持股超2%的Verition嫌价低要求重估。"
    },
    "pros": [
+    "ISS与GL建议投赞成票",
     "收购价较传闻前溢价52%",
-    "SaaS ARR同比增42%",
     "董事会一致支持交易"
    ],
    "cons": [
     "股价上行被收购价封顶",
-    "需股东及监管批准",
-    "GAAP经营亏损扩大"
+    "Verition质疑收购价偏低",
+    "尚需股东及监管批准"
    ]
   },
   "CIBR": {
@@ -872,7 +872,7 @@
     },
     {
      "k": "PER",
-     "v": "15.0x"
+     "v": "15.3x"
     },
     {
      "k": "Fwd PER",
@@ -898,16 +898,17 @@
     "bear": 11,
     "n": 18,
     "source": "Yahoo!ファイナンス掲示板",
-    "summary": "本周话题仍是集团连发安全事件：云服务遭入侵、ロリポップ泄露51万条；空方忧补偿费用与信任受损。"
+    "summary": "本周集团再添一起：GMO-GS旗下WP租赁服务器遭入侵；空方忧连环事件损信任与补偿费用，多方称全年预期已计入事件影响。"
    },
    "pros": [
     "设社外董事主导的检证组织",
-    "承诺补偿FX不正交易损失"
+    "承诺补偿FX不正交易损失",
+    "全年预期已计入事件影响"
    ],
    "cons": [
+    "子公司12月再遭入侵",
     "补偿申请约30.5亿日元",
-    "高层承认漏洞早被指出未修",
-    "ロリポップ平文密码泄露"
+    "高层承认漏洞早被指出未修"
    ]
   },
   "4784.T": {
@@ -1063,7 +1064,7 @@
     },
     {
      "k": "PER",
-     "v": "24.6x"
+     "v": "24.4x"
     },
     {
      "k": "Fwd PER",
@@ -1089,7 +1090,7 @@
     "bear": 9,
     "n": 20,
     "source": "Yahoo!ファイナンス掲示板",
-    "summary": "本周社长对谈AI×认证战略，并公布增配至74.35日元；多方看3Q增收增益，空方担忧TrustLogin泄露与集团信任。"
+    "summary": "10日公布旗下あんしんWPサーバー遭入侵、最多712契约数据外流，11日股价跌8.3%；多方仍看增配与3Q增收增益。"
    },
    "pros": [
     "年度股息预增至74.35日元",
@@ -1097,9 +1098,9 @@
     "布局AI代理认证需求"
    ],
    "cons": [
-    "TrustLogin文件曾外泄",
-    "集团事件后股价曾急跌",
-    "市值小、流动性偏低"
+    "WP服务器712契约遭入侵",
+    "12月11日单日跌8.3%",
+    "起初以服务器故障告知"
    ]
   },
   "4051.T": {
@@ -1255,7 +1256,7 @@
     },
     {
      "k": "PER",
-     "v": "11.3x"
+     "v": "11.2x"
     },
     {
      "k": "PSR",
@@ -1423,7 +1424,7 @@
     },
     {
      "k": "PER",
-     "v": "4.1x"
+     "v": "4.3x"
     },
     {
      "k": "PSR",
@@ -1482,7 +1483,7 @@
     },
     {
      "k": "PER",
-     "v": "15.8x"
+     "v": "16.2x"
     },
     {
      "k": "PSR",
@@ -1574,39 +1575,12 @@
  },
  "events": [
   {
-   "date": "2026-11-19",
-   "title": "Palo Alto拟以45亿美元全股票收购AI公司Applied Compute",
-   "type": "并购融资",
-   "url": "https://csoonline.com/article/4250669/palo-alto-networks-bets-4-5b-on-enterprise-ai-with-applied-compute-acquisition.html",
-   "symbols": [
-    "PANW"
-   ]
-  },
-  {
    "date": "2026-11-23",
    "title": "CrowdStrike宣布以约439亿美元全股票收购Zscaler",
    "type": "并购融资",
    "url": "https://www.sec.gov/Archives/edgar/data/0001713683/000119312526471211/d115803dex991.htm",
    "symbols": [
     "CRWD",
-    "ZS"
-   ]
-  },
-  {
-   "date": "2026-11-23",
-   "title": "CrowdStrike Q3财报：营收15.8亿美元增28%，上调全年指引",
-   "type": "财报",
-   "url": "https://www.vermoegenszentrum.ch/en/stock-exchange-and-markets/news/crowdstrike-swings-q3-fy27-net-profit-usd-2486-million-q3-fy27",
-   "symbols": [
-    "CRWD"
-   ]
-  },
-  {
-   "date": "2026-11-23",
-   "title": "Zscaler Q1财报：营收9.49亿美元增20%，因被收购撤回指引",
-   "type": "财报",
-   "url": "https://finviz.com/news/425987/zscaler-announces-first-quarter-fiscal-year-2027-financial-results",
-   "symbols": [
     "ZS"
    ]
   },
@@ -1621,24 +1595,6 @@
    ]
   },
   {
-   "date": "2026-11-30",
-   "title": "Rubrik季度营收4.615亿美元增32%，上调全年指引",
-   "type": "财报",
-   "url": "https://finviz.com/news/430256/five-security-and-software-reports-five-raised-outlooks-this-week",
-   "symbols": [
-    "RBRK"
-   ]
-  },
-  {
-   "date": "2026-12-02",
-   "title": "Okta季度营收8.34亿美元增12%，上调全年营收与EPS指引",
-   "type": "财报",
-   "url": "https://finviz.com/news/428822/okta-announces-third-quarter-fiscal-year-2027-financial-results",
-   "symbols": [
-    "OKTA"
-   ]
-  },
-  {
    "date": "2026-12-02",
    "title": "NSA等发布后量子加密迁移提醒，网安股次日普涨",
    "type": "其他",
@@ -1649,22 +1605,6 @@
     "NET",
     "CRWD"
    ]
-  },
-  {
-   "date": "2026-12-03",
-   "title": "SentinelOne季度营收3.147亿美元增22%，宣布3亿美元回购",
-   "type": "财报",
-   "url": "https://finviz.com/news/430256/five-security-and-software-reports-five-raised-outlooks-this-week",
-   "symbols": [
-    "S"
-   ]
-  },
-  {
-   "date": "2026-12-06",
-   "title": "LG新能源遭网络攻击，全球15座工厂暂停生产",
-   "type": "安全事件",
-   "url": "https://www.bleepingcomputer.com/news/security/lg-energy-solution-cyberattack-disrupts-global-production/",
-   "symbols": []
   },
   {
    "date": "2026-12-07",
@@ -1691,15 +1631,6 @@
   },
   {
    "date": "2026-12-08",
-   "title": "Check Point：11月勒索攻击达1123起创纪录，n0n居首",
-   "type": "其他",
-   "url": "https://blog.checkpoint.com/security/november-2026-cyber-threat-landscape-record-ransomware-rising-genai-risk-and-n0n-taking-the-top-spot",
-   "symbols": [
-    "CHKP"
-   ]
-  },
-  {
-   "date": "2026-12-08",
    "title": "Michael Burry披露做空Palo Alto与CrowdStrike",
    "type": "其他",
    "url": "https://fourweekmba.com/ai-burry-says-he-is-short-palo-alto-and-crowdstrike-after-rally",
@@ -1715,6 +1646,73 @@
    "url": "https://breachnews.com/cyber-attacks/fortinet-fortimanager-fortianalyzer-zero-day-cve-2026-147577/",
    "symbols": [
     "FTNT"
+   ]
+  },
+  {
+   "date": "2026-12-09",
+   "title": "IIS漏洞NemesIIS补丁发布后数小时即遭大规模利用",
+   "type": "安全事件",
+   "url": "https://csoonline.com/article/4258791/critical-microsoft-nemesiis-flaw-exploited-broadly-hours-after-patch.html",
+   "symbols": []
+  },
+  {
+   "date": "2026-12-10",
+   "title": "GMO-GS旗下あんしんWPサーバー遭入侵，最多712契约数据外流",
+   "type": "安全事件",
+   "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003945/",
+   "symbols": [
+    "3788.T",
+    "9449.T"
+   ]
+  },
+  {
+   "date": "2026-12-10",
+   "title": "勒索服务器曝光：27国238台FortiGate防火墙遭入侵植入后门",
+   "type": "安全事件",
+   "url": "https://bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls",
+   "symbols": [
+    "FTNT"
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "title": "PAN-OS SAML漏洞CVE-2026-0342遭在野利用，可致防火墙宕机",
+   "type": "安全事件",
+   "url": "https://csoonline.com/article/4259711/palo-alto-networks-fixes-actively-exploited-flaw-in-pan-os-firewalls.html",
+   "symbols": [
+    "PANW"
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "title": "Jefferies将Cloudflare升至买入，目标价由315升至500美元",
+   "type": "其他",
+   "url": "https://www.optionfinance.fr/info-financiere-en-continu/d/2026-12-11-jefferies-passe-a-lachat-sur-cloudflare.html",
+   "symbols": [
+    "NET"
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "title": "思科收购AI安全初创Crimson Ray并入Splunk",
+   "type": "并购融资",
+   "url": "https://dealroom.co/news/181240-cisco-buys-stealth-ai-security-startup-crimson-ray-in-fourth-2026-deal",
+   "symbols": []
+  },
+  {
+   "date": "2026-12-11",
+   "title": "澳大利亚邮政约500万客户数据泄露，Woolworths等亦遭入侵",
+   "type": "安全事件",
+   "url": "https://www.esecurityplanet.com/weekly-roundup/exchange-zero-day-ai-attacks-and-mega-breaches-define-the-week/",
+   "symbols": []
+  },
+  {
+   "date": "2026-12-22",
+   "title": "Varonis特别股东会表决Proofpoint收购，ISS与GL均建议赞成",
+   "type": "并购融资",
+   "url": "https://finviz.com/news/432753/iss-recommends-shareholders-vote-for-the-proposed-acquisition-of-varonis-by-proofpoint",
+   "symbols": [
+    "VRNS"
    ]
   }
  ]
