@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-19 07:24 JST",
+ "generatedAt": "2026-12-19 09:53 JST",
  "stocks": {
   "CRWD": {
    "fin": [
@@ -111,7 +111,7 @@
    "earningsDate": "2027-02-16",
    "sentiment": {
     "bull": 6,
-    "bear": 16,
+    "bear": 15,
     "n": 30,
     "source": "Stocktwits",
     "summary": "17日宣布收购AI代理身份安全公司Clutch，股价升至约479美元；多方看AI安全需求，空方忧高估值与做空。"
@@ -234,7 +234,7 @@
    "sentiment": {
     "bull": 6,
     "bear": 0,
-    "n": 24,
+    "n": 25,
     "source": "Stocktwits",
     "summary": "按1.135换股比例跟随CRWD走高至约274美元；17日两家CEO联合会见客户；空方指已沦为CRWD影子股。"
    },
@@ -291,7 +291,7 @@
    "finNote": "最近 12 个月",
    "earningsDate": "2027-02-09",
    "sentiment": {
-    "bull": 14,
+    "bull": 16,
     "bear": 1,
     "n": 30,
     "source": "Stocktwits",
@@ -342,7 +342,7 @@
    "finNote": "最近 12 个月",
    "earningsDate": "2027-03-11",
    "sentiment": {
-    "bull": 14,
+    "bull": 13,
     "bear": 0,
     "n": 30,
     "source": "Stocktwits",
@@ -401,7 +401,7 @@
    "finNote": "最近 12 个月",
    "earningsDate": "2027-03-11",
    "sentiment": {
-    "bull": 10,
+    "bull": 9,
     "bear": 0,
     "n": 30,
     "source": "Stocktwits",
@@ -649,9 +649,9 @@
    "finNote": "最近 12 个月",
    "earningsDate": "2027-02-02",
    "sentiment": {
-    "bull": 0,
+    "bull": 1,
     "bear": 0,
-    "n": 1,
+    "n": 2,
     "source": "Stocktwits",
     "summary": "18日涨6.5%收240.47；多方看AI风险运营中心与漏洞管理需求，空方嫌高于共识目标及CEO减持。"
    },
@@ -1002,7 +1002,7 @@
     },
     {
      "k": "PER",
-     "v": "23.8x"
+     "v": "23.6x"
     },
     {
      "k": "Fwd PER",
