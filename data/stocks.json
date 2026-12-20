@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-20 07:23 JST",
+ "generatedAt": "2026-12-21 07:21 JST",
  "stocks": {
   "CRWD": {
    "fin": [
@@ -48,7 +48,7 @@
    "earningsDate": "2027-03-02",
    "sentiment": {
     "bull": 9,
-    "bear": 1,
+    "bear": 0,
     "n": 30,
     "source": "Stocktwits",
     "summary": "18日富国银行上调目标至280，股价涨约9%；多方看AI安全需求与ARR增长，空方忧估值与收购ZS审批。"
@@ -110,8 +110,8 @@
    "finNote": "最近 12 个月",
    "earningsDate": "2027-02-16",
    "sentiment": {
-    "bull": 8,
-    "bear": 11,
+    "bull": 6,
+    "bear": 8,
     "n": 30,
     "source": "Stocktwits",
     "summary": "18日收涨4.6%至487美元创新高，富国银行目标升至540；多方看AI安全与Clutch收购，空方忧估值与做空。"
@@ -159,7 +159,7 @@
     },
     {
      "k": "Fwd PER",
-     "v": "48.7x"
+     "v": "48.6x"
     },
     {
      "k": "PSR",
@@ -232,9 +232,9 @@
    "finNote": "最近 12 个月",
    "earningsDate": "2027-02-25",
    "sentiment": {
-    "bull": 6,
+    "bull": 7,
     "bear": 1,
-    "n": 24,
+    "n": 26,
     "source": "Stocktwits",
     "summary": "18日随CRWD大涨约9%至约293美元；CRWD称交易约2027年完成；多方看换股协同，空方忧审批与评级下调。"
    },
@@ -277,7 +277,7 @@
     },
     {
      "k": "Fwd PER",
-     "v": "200.5x"
+     "v": "193.1x"
     },
     {
      "k": "PSR",
@@ -291,7 +291,7 @@
    "finNote": "最近 12 个月",
    "earningsDate": "2027-02-09",
    "sentiment": {
-    "bull": 14,
+    "bull": 13,
     "bear": 1,
     "n": 30,
     "source": "Stocktwits",
@@ -387,7 +387,7 @@
     },
     {
      "k": "Fwd PER",
-     "v": "73.8x"
+     "v": "70.4x"
     },
     {
      "k": "PSR",
@@ -395,13 +395,13 @@
     },
     {
      "k": "PBR",
-     "v": "8.1x"
+     "v": "9.9x"
     }
    ],
    "finNote": "最近 12 个月",
    "earningsDate": "2027-03-11",
    "sentiment": {
-    "bull": 9,
+    "bull": 8,
     "bear": 0,
     "n": 30,
     "source": "Stocktwits",
@@ -446,11 +446,11 @@
     },
     {
      "k": "PER",
-     "v": "121.7x"
+     "v": "99.9x"
     },
     {
      "k": "Fwd PER",
-     "v": "50.3x"
+     "v": "51.1x"
     },
     {
      "k": "PSR",
@@ -458,7 +458,7 @@
     },
     {
      "k": "PBR",
-     "v": "5.5x"
+     "v": "5.6x"
     }
    ],
    "finNote": "最近 12 个月",
@@ -509,7 +509,7 @@
     },
     {
      "k": "PER",
-     "v": "21.2x"
+     "v": "21.7x"
     },
     {
      "k": "Fwd PER",
@@ -774,7 +774,7 @@
     "bear": 0,
     "n": 1,
     "source": "Stocktwits",
-    "summary": "22日表决Proofpoint以49.75美元收购，ISS与GL建议赞成；Verition称值62-70，另有3起诉讼。"
+    "summary": "22日周一表决Proofpoint以49.75美元收购，ISS与GL建议赞成；Verition称值62-70，另有诉讼。"
    },
    "pros": [
     "ISS与GL建议投赞成票",
@@ -871,7 +871,7 @@
     },
     {
      "k": "PER",
-     "v": "15.0x"
+     "v": "15.3x"
     },
     {
      "k": "Fwd PER",
@@ -956,11 +956,11 @@
    "finNote": "最近 12 个月",
    "earningsDate": null,
    "sentiment": {
-    "bull": 6,
+    "bull": 7,
     "bear": 5,
-    "n": 11,
+    "n": 12,
     "source": "Yahoo!ファイナンス掲示板",
-    "summary": "Onamae.com与ConoHa WING恢复进度20日达95%，部分网站显示异常；18日收316日元；空方忧数据丢失与客户流失。"
+    "summary": "Onamae.com与ConoHa WING恢复进度20日达95%，部分网站显示异常；空方忧数据或遭阅览，原因仍在调查。"
    },
    "pros": [
     "20日恢复进度达95%",
@@ -1255,7 +1255,7 @@
     },
     {
      "k": "PER",
-     "v": "11.3x"
+     "v": "11.2x"
     },
     {
      "k": "PSR",
@@ -1372,7 +1372,7 @@
     },
     {
      "k": "PER",
-     "v": "10.8x"
+     "v": "10.7x"
     },
     {
      "k": "Fwd PER",
@@ -1670,7 +1670,7 @@
   },
   {
    "date": "2026-12-16",
-   "title": "美国司法部经NemesIIS漏洞遭AI驱动攻击入侵，应急通知系统下线",
+   "title": "NemesIIS漏洞遭广泛利用，Trend Micro与美司法部相继遭入侵",
    "type": "安全事件",
    "url": "https://securityaffairs.com/205755/hacking/ai-powered-attack-reportedly-breached-us-justice-department-exploiting-nemesiis-flaw.html",
    "symbols": []
