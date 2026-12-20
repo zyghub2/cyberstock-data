@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-20 07:35 JST",
+ "updatedAt": "2026-12-21 07:40 JST",
  "stocks": {
   "CRWD": {
    "summary": "18日富国银行上调目标至280，股价涨约9%；多方看AI安全需求与ARR增长，空方忧估值与收购ZS审批。",
@@ -157,7 +157,7 @@
    ]
   },
   "VRNS": {
-   "summary": "22日表决Proofpoint以49.75美元收购，ISS与GL建议赞成；Verition称值62-70，另有3起诉讼。",
+   "summary": "22日周一表决Proofpoint以49.75美元收购，ISS与GL建议赞成；Verition称值62-70，另有诉讼。",
    "pros": [
     "ISS与GL建议投赞成票",
     "较传闻前溢价约52%",
@@ -183,7 +183,7 @@
    ]
   },
   "4784.T": {
-   "summary": "Onamae.com与ConoHa WING恢复进度20日达95%，部分网站显示异常；18日收316日元；空方忧数据丢失与客户流失。",
+   "summary": "Onamae.com与ConoHa WING恢复进度20日达95%，部分网站显示异常；空方忧数据或遭阅览，原因仍在调查。",
    "pros": [
     "20日恢复进度达95%",
     "邮件服务器未遭入侵",
@@ -416,7 +416,7 @@
   },
   {
    "date": "2026-12-16",
-   "title": "美国司法部经NemesIIS漏洞遭AI驱动攻击入侵，应急通知系统下线",
+   "title": "NemesIIS漏洞遭广泛利用，Trend Micro与美司法部相继遭入侵",
    "type": "安全事件",
    "url": "https://securityaffairs.com/205755/hacking/ai-powered-attack-reportedly-breached-us-justice-department-exploiting-nemesiis-flaw.html",
    "symbols": []
