@@ -1,329 +1,329 @@
 {
- "updatedAt": "2026-12-24 07:23 JST",
+ "updatedAt": "2026-12-25 07:24 JST",
  "stocks": {
   "CRWD": {
-   "summary": "22日跌约1%，23日盘中回升约1.3%；讨论区偏空，空方嫌约40倍市销率、Burry做空，多方看AI安全需求。",
+   "summary": "22日跌约2%；富国目标升至280、美银重启买入；多方看AI安全需求，空方嫌估值高、并购稀释。",
    "pros": [
-    "23日盘中回升约1.3%",
     "美银重启买入目标295",
+    "富国目标升至280",
     "ARR增27%至62.6亿"
    ],
    "cons": [
-    "约40倍市销率遭质疑",
-    "Burry公开做空CRWD",
+    "远期市盈率约158倍",
+    "全股票收购ZS致稀释",
     "ZS并购遭律所调查"
    ]
   },
   "PANW": {
-   "summary": "23日宣布收购Terra Security，盘中涨约1.1%近一年高点；多方看AI安全需求，空方质疑靠溢价并购替代自研。",
+   "summary": "富国上调目标后18日涨约7%创新高；多方看AI攻击推升需求及连续并购，空方嫌估值偏高。",
    "pros": [
-    "收购Terra Security",
-    "23日盘中涨约1.1%",
-    "Q3营收增39.2%"
+    "富国维持增持上调目标",
+    "Q3营收增39%至34.5亿",
+    "拟购Clutch与Terra"
    ],
    "cons": [
-    "共识目标约421低于现价",
-    "营业利润率降至约4%",
-    "并购溢价遭讨论区质疑"
+    "市现率约93倍",
+    "共识目标约421低于现价"
    ]
   },
   "FTNT": {
-   "summary": "续涨，23日盘中约199.9美元逼近一年高点；多方看TD Cowen上调目标，空方忧FortiManager漏洞遭利用。",
+   "summary": "TD Cowen目标升至225、21日涨2.8%；多方看防火墙与数据中心需求，空方指FortiManager零日。",
    "pros": [
-    "23日盘中逼近一年高点",
     "TD Cowen目标升至225",
+    "18日大涨8.76%",
     "Q3营收增20.5%"
    ],
    "cons": [
-    "共识目标约161低于现价",
-    "FortiManager遭利用"
+    "FortiManager遭利用",
+    "共识目标161低于现价",
+    "富国维持低配"
    ]
   },
   "ZS": {
-   "summary": "22日跌约1.2%；讨论区偏空，空方称已卖身、涨幅受限，多方看换股跟随CRWD；律所调查交易是否公平。",
+   "summary": "随CRWD及板块走高，18日涨6.43%；多方看换股价值随CRWD上升，空方关注律所调查与审批。",
    "pros": [
     "1股换1.135股CRWD",
-    "协同营收目标约10亿美元",
-    "合并后ARR逾100亿"
+    "Jefferies目标285"
    ],
    "cons": [
+    "多家律所调查并购",
     "需股东及监管批准",
-    "律所调查交易公平性",
-    "逾半数分析师评持有"
+    "最快FY2028下半年交割"
    ]
   },
   "NET": {
-   "summary": "21日涨约6.2%收398美元创新高，22日回落约2.4%；多方看86亿美元AI合约，空方嫌估值高、需追加资本开支。",
+   "summary": "21日收398美元创新高、六连涨；多方看86亿美元AI合约，空方嫌约51倍市销率与资本开支。",
    "pros": [
-    "21日收398美元创新高",
     "签86亿美元AI算力合约",
-    "上调Q4营收指引"
+    "上调Q4营收指引",
+    "美银买入目标450"
    ],
    "cons": [
-    "需追加约23亿资本开支",
-    "毛利率降至72.4%",
-    "Guggenheim维持卖出"
+    "Guggenheim维持卖出",
+    "远期市盈率约218倍",
+    "需追加约23亿资本开支"
    ]
   },
   "RBRK": {
-   "summary": "22日收140.37美元，六连涨并超10月收盘高点；多方看软件板块走强与恢复需求，空方忧Q4增速放缓、仍亏损。",
+   "summary": "21日涨6.2%创12个月新高；多方看营收增约32%与AI安全开支，空方嫌约17.5倍市销率、增速放缓。",
    "pros": [
-    "22日收140.37美元",
-    "连续六个交易日上涨",
-    "Jefferies列2027首选"
+    "季营收增约32%",
+    "18日涨9.7%",
+    "股价创12个月新高"
    ],
    "cons": [
-    "Q4营收指引增速放缓",
-    "GAAP营业仍亏损",
-    "CTO 12月减持3.8万股"
+    "市销率约17.5倍",
+    "增速自38%放缓",
+    "仍有营业亏损"
    ]
   },
   "S": {
-   "summary": "22日基本持平，23日盘中涨约1.1%逼近一年高点；多方看净新增ARR创纪录与BofA买入，空方嫌估值高、内部人减持。",
+   "summary": "美银首次覆盖给买入目标40，18日涨约7%；多方看行业增长，空方指CEO减持及评级分歧。",
    "pros": [
-    "23日盘中逼近一年高点",
-    "BofA买入目标40美元",
-    "Q3营收增21.5%超预期"
+    "美银买入目标40",
+    "Jefferies目标40",
+    "Q3营收增21.5%"
    ],
    "cons": [
-    "高于共识目标约29.8",
-    "CEO 10日售约277万美元",
-    "近90日内部人售约2140万"
+    "CEO减持8.6万股",
+    "共识目标29.81低于现价",
+    "多家维持中性"
    ]
   },
   "OKTA": {
-   "summary": "22日收225.95连涨两日；多方看AI代理身份安全需求与BofA买入评级，空方嫌约53倍远期市盈率及CFO大额减持。",
+   "summary": "美银称网安迎黄金时代，18日大涨约5%；多方看AI代理身份需求，空方忧约53倍市盈率与CFO减持。",
    "pros": [
-    "22日收225.95连涨两日",
-    "BofA买入目标250",
-    "新董事Srinivasan"
+    "年内涨约159%",
+    "美银买入目标250",
+    "新产品占预订约30%"
    ],
    "cons": [
-    "约53倍远期市盈率",
-    "CFO 16日售约1180万美元",
-    "CRO 10日售约330万美元"
+    "远期市盈率约53倍",
+    "CFO售约1180万美元",
+    "Q4增速放缓至10-11%"
    ]
   },
   "CHKP": {
-   "summary": "22日收178.88创本周新高；多方看AI推动平台整合、估值低于同业，空方指营收下滑、现价已高于共识目标。",
+   "summary": "Jefferies目标215、Truist目标200；多方看AI防火墙与Q4管线，空方忧营收下滑与高管减持。",
    "pros": [
-    "22日收178.88本周新高",
-    "Jefferies目标升至215",
-    "约20倍市盈率低于同业"
+    "Jefferies目标215",
+    "公司称Q4管线强劲",
+    "推出AI网络防火墙"
    ],
    "cons": [
     "Q3营收同比降1.1%",
-    "现价高于共识目标",
-    "富国维持中性目标165"
+    "分析师目标中位155",
+    "高管半年内4笔卖出"
    ]
   },
   "TENB": {
-   "summary": "18日冲高至57.18后21、22日连跌至54.62；多方看AI新品及摩根大通目标65，空方指共识目标约49、增速放缓。",
+   "summary": "摩根大通目标升至65后逼近52周高点再回落；多方看AI漏洞激增，空方忧股价高于共识49.4。",
    "pros": [
     "摩根大通目标升至65",
-    "Hexa AI可选Mistral",
-    "18日曾涨7.8%"
+    "Q3营收超预期",
+    "AI模型可自选"
    ],
    "cons": [
-    "21-22日累计跌约4.5%",
-    "共识目标49.4低于现价",
-    "Q4增速放缓至约7%"
+    "股价高于共识49.4",
+    "Q4增速放缓",
+    "董事近期减持"
    ]
   },
   "QLYS": {
-   "summary": "18日涨至240.47后回落，22日收232.23；多方看升评与Q3超预期，空方嫌共识目标212低于现价及高管减持。",
+   "summary": "18日随板块涨6.3%；多方看评级上调与全年指引上调，空方忧共识目标212低于现价与CEO减持。",
    "pros": [
     "Wedbush目标升至245",
-    "Q3每股收益超预期",
-    "Wall St Zen升评买入"
+    "上调全年营收指引",
+    "Truist目标240"
    ],
    "cons": [
-    "21日跌2.7%收233.96",
-    "共识目标212低于现价",
-    "CEO 14日售约59万美元"
+    "共识目标212",
+    "CEO减持2500股",
+    "共识评级为持有"
    ]
   },
   "RPD": {
-   "summary": "21日收20.63处52周高位，22日回落至20.19；多方看Q3超预期与私有化题材，空方指营收下滑、共识目标约14。",
+   "summary": "18日涨6.8%创52周新高；多方看Q3超预期与私有化预期，空方忧营收下滑与共识目标约14。",
    "pros": [
     "Q3每股0.60超预期",
-    "与NVIDIA合作AI测试",
-    "11月被列私有化候选"
+    "创52周新高",
+    "被列私有化候选"
    ],
    "cons": [
-    "共识目标约14低于现价",
     "Q3营收同比降2.5%",
-    "20家中4家给卖出"
+    "共识目标约14.08",
+    "董事11月减持"
    ]
   },
   "VRNS": {
-   "summary": "22日股东会以约8648万票赞成通过Proofpoint每股49.75美元收购，预计年底前完成；当日收49.63。",
+   "summary": "22日股东会高票通过Proofpoint每股49.75美元现金收购，8-K称预计年底前交割，尚未退市。",
    "pros": [
-    "股东会高票通过收购",
-    "预计2026年底前完成",
-    "每股49.75美元现金"
+    "每股49.75美元现金",
+    "股东会高票通过"
    ],
    "cons": [
-    "Verition称低估公司价值",
-    "薪酬议案反对约3834万票",
-    "完成后将退市"
+    "交割前仍需监管批准",
+    "上行空间封顶",
+    "交割后将退市"
    ]
   },
   "9449.T": {
-   "summary": "21日子公司下修利润并停派期末股息，同日Onamae.com SD方案再遭入侵；多方看服务已恢复，空方忧入侵未止。",
+   "summary": "揭示板未读到；21日涨4.7%后横盘，多方看股东优待与反弹，空方忧子公司停派股息及入侵频发。",
    "pros": [
     "20日全部服务器恢复",
-    "14日宣布扩充股东优待",
-    "已设治理检验专项组"
+    "扩充股东优待",
+    "周涨约4%至3420日元"
    ],
    "cons": [
-    "SD方案21日再遭入侵",
-    "集团4个月连遭入侵",
-    "12月事件补偿未公布"
+    "子公司下调利润停息",
+    "两个月内多起入侵",
+    "入侵手法未公开"
    ]
   },
   "4784.T": {
-   "summary": "21日下修净利润至35亿日元并取消期末股息，同日SD方案再遭入侵；多方看经常利润预期不变，空方忧事件未止。",
+   "summary": "揭示板未读到；下调净利40.7%并停派期末股息，22日跌4.1%；多方看服务恢复，空方忧特别损失。",
    "pros": [
-    "营收与经常利润预期维持",
-    "3Q营业利润增32.6%",
-    "已重装系统并加强监控"
+    "全部服务器已恢复",
+    "股价守住330日元",
+    "已强化监控体制"
    ],
    "cons": [
-    "净利润预期下调40.7%",
-    "年度股息减至16.97日元",
-    "SD方案密码或遭破解"
+    "净利预期降至35亿",
+    "期末股息为0",
+    "数据仅恢复至12日"
    ]
   },
   "3769.T": {
-   "summary": "本周无个别新消息；多方看利润创新高、连续增收增益与CDP A级，空方担忧EC放缓及集团连环入侵事件。",
+   "summary": "揭示板未读到；无个别新闻，股价周涨1.8%至7943日元；多方看连续增收增益，空方忧EC放缓。",
    "pros": [
-    "FY26营业利润增20.1%",
     "连续21年增收增益",
-    "连续两年入选CDP A级"
+    "FY26营业利润增20.1%"
    ],
    "cons": [
     "EC交易增长放缓",
-    "东洋经济称转为守势",
-    "集团连环入侵事件"
+    "12月11日曾跌7.9%"
    ]
   },
   "3788.T": {
-   "summary": "安心WP服务器712份合约外泄后无新进展，股价18至23日涨约22%原因未明；多方看增配与PQC，空方忧二次受害。",
+   "summary": "揭示板未读到；18-24日涨约22%原因未明；多方看PQC迁移支持，空方忧安心WP服务器泄露。",
    "pros": [
-    "扩充股东优待计划",
-    "年度股息预增至74.35日元",
-    "推出PQC迁移支持"
+    "推出PQC迁移支持",
+    "周涨约22%"
    ],
    "cons": [
-    "712份合约数据外泄",
-    "已确认二次受害",
-    "集团连环入侵事件"
+    "712份合约信息外泄",
+    "已现冒名诈骗邮件",
+    "上涨原因未明"
    ]
   },
   "4051.T": {
-   "summary": "本周无个别新消息；多方看营业利润增30%、增配至158日元及DOE下限，空方担忧下期营收几乎不增。",
+   "summary": "揭示板未读到；21日涨6.9%后稳在约6000日元；多方看增配至158日元，空方忧下期营收仅增0.9%。",
    "pros": [
     "FY26营业利润增30.4%",
-    "下期预增配至158日元",
-    "设DOE10%下限"
+    "下期股息增至158日元",
+    "周涨约6.4%"
    ],
    "cons": [
     "下期营收仅增0.9%",
-    "集团入侵事件拖累情绪"
+    "成交量偏少"
    ]
   },
   "3633.T": {
-   "summary": "Lolipop泄露51.6万条信息后无新进展，21日AI网关宣布接入日本4家企业模型；多方看AI新服务，空方忧信任受损。",
+   "summary": "揭示板未读到；22日盘中触2769日元、周涨6.3%；多方看AI网关，空方忧Lolipop泄露51.6万条。",
    "pros": [
-    "AI网关接入国内4家模型",
-    "27年4月改控股公司体制",
-    "与MakeShop整合协商中"
+    "AI网关接入4家模型",
+    "27年4月改控股体制",
+    "周涨约6.3%"
    ],
    "cons": [
-    "51.6万条客户信息泄露",
-    "约11.8万条明文密码",
-    "已退会用户信息残留"
+    "泄露51.6万条信息",
+    "大量密码明文保存"
    ]
   },
   "7177.T": {
-   "summary": "22日公告收取子公司股息，无其他新消息；多方看营业利润创新高与高股息，空方忧集团入侵事件波及。",
+   "summary": "揭示板未读到；28日为股息权利最后交易日；多方看利润创新高与高股息，空方忧集团入侵余波。",
    "pros": [
     "1-9月营业利润创新高",
     "全年股息预期68.6日元",
-    "差价合约业务带动增长"
+    "28日为权利最后日"
    ],
    "cons": [
     "集团入侵致客户流失",
-    "加密资产业务下滑",
-    "泰国业务以失败告终"
+    "GMO互联网停派期末息"
    ]
   },
   "5250.T": {
-   "summary": "本周无新公告；多方看11日上调经常利润预期63.5%并拟设WordPress研究子公司，空方关注营收预期下调5.6%。",
+   "summary": "揭示板未读到；本周无新公告；多方看经常利润预期上调63.5%与WordPress研究子公司，空方看营收下调。",
    "pros": [
     "经常利润预期上调63.5%",
-    "将设WordPress研究子公司",
-    "费用优化超预期"
+    "拟设WordPress研究子公司"
    ],
    "cons": [
     "营收预期下调5.6%",
-    "其他服务低于计划"
+    "集团入侵事件余波"
    ]
   },
   "3695.T": {
-   "summary": "21日公告设立子公司，细节未获；多方看1-9月营业利润增156%、净利润已超全年预期，空方忧营收持续下滑。",
+   "summary": "揭示板未读到；21日公告设立子公司；多方看1-9月营业利润增156%，空方忧营收持续下滑。",
    "pros": [
     "1-9月营业利润增156%",
-    "净利润已超全年预期",
-    "21日宣布设立子公司"
+    "21日公告设立子公司"
    ],
    "cons": [
-    "1-9月营收同比减16.3%"
+    "1-9月营收减16.3%",
+    "集团入侵事件余波"
    ]
   },
   "415A.T": {
-   "summary": "21日宣布应用外支付服务支持PayPay；多方看1-9月经常利润增24.8%，空方担忧营收减7.6%及净利润大减。",
+   "summary": "揭示板未读到；应用外支付支持PayPay；多方看经常利润增24.8%，空方忧营收与净利润下滑。",
    "pros": [
-    "应用外支付新增PayPay",
-    "1-9月经常利润增24.8%",
-    "1-9月营业利润增10.6%"
+    "应用外支付支持PayPay",
+    "1-9月经常利润增24.8%"
    ],
    "cons": [
-    "1-9月营收同比减7.6%",
+    "1-9月营收减7.6%",
     "净利润同比减76%"
    ]
   },
   "6180.T": {
-   "summary": "本周无新公告；多方看新增可兑现积分优待、存量收入增68%，空方担忧全年经常利润预期减38%。",
+   "summary": "揭示板未读到；本周无新公告；多方看可兑现积分优待与存量收入增68%，空方忧全年利润预期下滑。",
    "pros": [
     "新增可兑现积分优待",
-    "存量型收入同比增68.2%",
-    "预约系统导入超1000间"
+    "存量收入增68%"
    ],
    "cons": [
     "全年经常利润预期减38%",
-    "新优待积分额度未公布"
+    "集团入侵事件余波"
    ]
   },
   "410A.T": {
-   "summary": "21日盘后上调经常利润预期并增配，22日股价涨4.7%创年内新高；空方担忧上调幅度仅2%与商誉摊销。",
+   "summary": "揭示板未读到；21日上调利润预期并增配，22日盘中涨约5.7%创年内新高；空方嫌上调仅约2%。",
    "pros": [
-    "经常利润预期上调至7.5亿",
-    "股息预期增至54.27日元",
-    "新增162名委托营业人员"
+    "经常利润预期升至7.55亿",
+    "股息增至54.27日元",
+    "22日创年内新高"
    ],
    "cons": [
-    "本次上调幅度仅2%",
-    "并表带来商誉摊销",
-    "自有资本比率降至40.8%"
+    "上调幅度仅约2%",
+    "部分增益靠集团委托",
+    "并表商誉摊销"
    ]
   }
  },
  "events": [
   {
+   "date": "2026-11-23",
+   "title": "CrowdStrike宣布以约439亿美元全股票收购Zscaler",
+   "type": "并购融资",
+   "url": "https://stocktwits.com/news-articles/markets/equity/crowdstrike-to-acquire-zscaler-for-43-9-b-in-all-stock-deal/cNbYCS4R9Sv",
+   "symbols": [
+    "CRWD",
+    "ZS"
+   ]
+  },
+  {
    "date": "2026-11-27",
-   "title": "GMO Pepabo旗下Lolipop泄露约51.6万条客户信息",
+   "title": "GMO Pepabo旗下Lolipop泄露约51.6万条客户信息，含明文密码",
    "type": "安全事件",
    "url": "https://scan.netsecurity.ne.jp/article/2026/12/08/56989.html",
    "symbols": [
@@ -333,37 +333,36 @@
   },
   {
    "date": "2026-12-09",
-   "title": "FortiManager零日CVE-2026-147577遭在野利用",
+   "title": "IIS漏洞NemesIIS（CVE-2026-142748）遭大规模利用",
    "type": "安全事件",
-   "url": "https://breachnews.com/cyber-attacks/fortinet-fortimanager-fortianalyzer-zero-day-cve-2026-147577/",
+   "url": "https://csoonline.com/article/4258791/critical-microsoft-nemesiis-flaw-exploited-broadly-hours-after-patch.html",
+   "symbols": []
+  },
+  {
+   "date": "2026-12-10",
+   "title": "FortiManager与PAN-OS漏洞被CISA列为已遭利用",
+   "type": "安全事件",
+   "url": "https://socradar.io/blog/fortimanager-cve-2026-147577-pan-os-cve-2026-0342-exploited/",
    "symbols": [
-    "FTNT"
+    "FTNT",
+    "PANW"
    ]
   },
   {
    "date": "2026-12-10",
-   "title": "GMO-GS旗下安心WP服务器遭入侵，最多712份合约数据外流",
+   "title": "GMO GlobalSign HD旗下安心WP服务器遭入侵，712份合约信息外流",
    "type": "安全事件",
-   "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003945/",
+   "url": "https://atmarkit.itmedia.co.jp/ait/spv/2612/15/news015.html",
    "symbols": [
     "3788.T",
     "9449.T"
    ]
   },
   {
-   "date": "2026-12-11",
-   "title": "PAN-OS SAML漏洞CVE-2026-0342遭在野利用，可致防火墙宕机",
-   "type": "安全事件",
-   "url": "https://csoonline.com/article/4259711/palo-alto-networks-fixes-actively-exploited-flaw-in-pan-os-firewalls.html",
-   "symbols": [
-    "PANW"
-   ]
-  },
-  {
    "date": "2026-12-13",
-   "title": "Onamae.com与ConoHa WING遭入侵停机约7天，20日全部恢复",
+   "title": "Onamae.com租用服务器与ConoHa WING遭入侵，全部服务器停机",
    "type": "安全事件",
-   "url": "https://sbbit.jp/article/cont1/189485",
+   "url": "https://kumanichi.com/articles/2068492",
    "symbols": [
     "4784.T",
     "9449.T"
@@ -371,7 +370,7 @@
   },
   {
    "date": "2026-12-14",
-   "title": "Cloudflare签下86亿美元7年AI算力合约，上调Q4营收指引",
+   "title": "Cloudflare签下逾86亿美元7年AI合约，上调Q4营收指引",
    "type": "其他",
    "url": "https://www.sec.gov/Archives/edgar/data/0001477333/000147733326000063/net8k12142026exhibit991.htm",
    "symbols": [
@@ -379,52 +378,56 @@
    ]
   },
   {
-   "date": "2026-12-15",
-   "title": "FortiWeb认证绕过漏洞CVE-2026-142383遭在野利用",
+   "date": "2026-12-16",
+   "title": "FortiWeb漏洞CVE-2026-142383遭利用，补丁后后门仍在",
    "type": "安全事件",
-   "url": "https://www.helpnetsecurity.com/2026/12/16/attackers-use-fortiweb-flaw-cve-2026-142383/",
+   "url": "https://securityboulevard.com/2026/12/lava-security-tracks-fortiweb-cve-2026-142383-attacks-from-backdoor-admin-accounts-to-internal-apps/",
    "symbols": [
     "FTNT"
    ]
   },
   {
    "date": "2026-12-16",
-   "title": "NemesIIS漏洞遭广泛利用，Trend Micro与美司法部相继遭入侵",
+   "title": "Cisco ASA/FTD满分漏洞CVE-2026-131524遭在野利用",
    "type": "安全事件",
-   "url": "https://securityaffairs.com/205755/hacking/ai-powered-attack-reportedly-breached-us-justice-department-exploiting-nemesiis-flaw.html",
+   "url": "https://helpnetsecurity.com/2026/12/17/cve-2026-131524-cisco-firewalls-dos",
    "symbols": []
   },
   {
    "date": "2026-12-17",
    "title": "Palo Alto宣布收购AI代理身份安全公司Clutch Security",
    "type": "并购融资",
-   "url": "https://finviz.com/news/434764/palo-alto-networks-to-acquire-clutch-security-to-discover-and-secure-all-ai-agent-identities-across-the-enterprise",
+   "url": "https://www.morningstar.com/news/pr-newswire/20261217sf22944/palo-alto-networks-to-acquire-clutch-security-to-discover-and-secure-all-ai-agent-identities-across-the-enterprise",
    "symbols": [
     "PANW"
    ]
   },
   {
-   "date": "2026-12-20",
-   "title": "Ivanti云端ITSM凭据库遭入侵，服务全球暂停，凭据被用于入侵客户M365",
-   "type": "安全事件",
-   "url": "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html",
-   "symbols": []
-  },
-  {
-   "date": "2026-12-21",
-   "title": "GMO互联网因遭入侵计特损，净利润预期下调40.7%、期末股息定为0",
-   "type": "安全事件",
-   "url": "https://tokyobrief.com/articles/gmo-internet-cuts-profit-guidance-cancels-year-end-dividend-breach",
+   "date": "2026-12-18",
+   "title": "富国看好2027年网安，CRWD、PANW、FTNT等普涨逾5%",
+   "type": "其他",
+   "url": "https://journalarta.com/en/2026/12/19/fortinet-shares-jump-8-76-as-wells-fargos-outlook-lifts-cybersecurity-stocks/",
    "symbols": [
-    "4784.T",
-    "9449.T"
+    "CRWD",
+    "PANW",
+    "FTNT",
+    "ZS",
+    "NET",
+    "S"
    ]
   },
   {
    "date": "2026-12-21",
-   "title": "Onamae.com共享服务器SD方案恢复次日再遭入侵，密码或已外泄",
+   "title": "Ivanti云端ITSM集成凭据遭滥用，平台全面暂停服务",
    "type": "安全事件",
-   "url": "https://smhn.info/202612-onamae-sd-plan-unauthorized-access-password-reset",
+   "url": "https://www.techtarget.com/news/ivanti-cloud-itsm-outage-continues-following-security-incident/886593/",
+   "symbols": []
+  },
+  {
+   "date": "2026-12-21",
+   "title": "GMO互联网因入侵计特别损失，净利润预期下调40.7%、期末股息为0",
+   "type": "财报",
+   "url": "https://s.kabutan.jp/news/k202612210007/",
    "symbols": [
     "4784.T",
     "9449.T"
@@ -432,7 +435,7 @@
   },
   {
    "date": "2026-12-22",
-   "title": "Varonis股东会通过Proofpoint收购案，预计2026年底前完成",
+   "title": "Varonis股东会通过Proofpoint收购案，预计2026年底前交割",
    "type": "并购融资",
    "url": "https://www.sec.gov/Archives/edgar/data/0001361113/000121390026131948/ea0316198-8k_varonis.htm",
    "symbols": [
@@ -441,21 +444,11 @@
   },
   {
    "date": "2026-12-23",
-   "title": "Palo Alto宣布收购AI渗透测试公司Terra Security",
+   "title": "据报Palo Alto收购AI渗透测试公司Terra Security",
    "type": "并购融资",
-   "url": "https://trendandticker.com/news/markets/software/2026-12-23/palo-alto-networks-panw-buys-terra-security-agentic-testing",
+   "url": "https://www.drweb.de/palo-alto-terra-security-uebernahme/",
    "symbols": [
     "PANW"
-   ]
-  },
-  {
-   "date": "2027-01-05",
-   "title": "CrowdStrike与Zscaler须于此日前提交HSR反垄断申报",
-   "type": "并购融资",
-   "url": "https://www.nacionale.com/en/articles/when-will-crowdstrike-zscaler-deal-close-shareholder-vote-antitrust-regulators-deadline",
-   "symbols": [
-    "CRWD",
-    "ZS"
    ]
   }
  ]
