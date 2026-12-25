@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-26 00:07 JST",
+ "generatedAt": "2026-12-26 07:22 JST",
  "stocks": {
   "CRWD": {
    "fin": [
@@ -47,21 +47,21 @@
    "finNote": "最近 12 个月",
    "earningsDate": "2027-03-02",
    "sentiment": {
-    "bull": 10,
+    "bull": 11,
     "bear": 1,
     "n": 30,
     "source": "Stocktwits",
-    "summary": "22日跌约2%；富国目标升至280、美银重启买入；多方看AI安全需求，空方嫌估值高、并购稀释。"
+    "summary": "24日涨1%至259.5美元；多方看AI攻击推动平台整合与ZS并购，空方嫌约40倍营收估值、CEO减持。"
    },
    "pros": [
     "美银重启买入目标295",
-    "富国目标升至280",
-    "ARR增27%至62.6亿"
+    "ARR增27%至62.6亿",
+    "24日涨1%至259.5美元"
    ],
    "cons": [
-    "远期市盈率约158倍",
-    "全股票收购ZS致稀释",
-    "ZS并购遭律所调查"
+    "远期市盈率约156倍",
+    "CEO按计划减持3万股",
+    "全股票收购ZS致稀释"
    ]
   },
   "PANW": {
@@ -110,20 +110,20 @@
    "finNote": "最近 12 个月",
    "earningsDate": "2027-02-16",
    "sentiment": {
-    "bull": 5,
-    "bear": 11,
+    "bull": 3,
+    "bear": 10,
     "n": 30,
     "source": "Stocktwits",
-    "summary": "富国上调目标后18日涨约7%创新高；多方看AI攻击推升需求及连续并购，空方嫌估值偏高。"
+    "summary": "24日涨0.9%至502.8美元逼近新高；多方看网安ETF创新高与连续并购，空方指RSI约72超买、成交清淡。"
    },
    "pros": [
-    "富国维持增持上调目标",
-    "Q3营收增39%至34.5亿",
+    "美银买入目标560",
+    "富国目标升至540",
     "拟购Clutch与Terra"
    ],
    "cons": [
-    "市现率约93倍",
-    "共识目标约421低于现价"
+    "RSI约72超买",
+    "共识目标约436低于现价"
    ]
   },
   "FTNT": {
@@ -172,20 +172,20 @@
    "finNote": "最近 12 个月",
    "earningsDate": "2027-02-04",
    "sentiment": {
-    "bull": 6,
+    "bull": 5,
     "bear": 0,
     "n": 30,
     "source": "Stocktwits",
-    "summary": "TD Cowen目标升至225、21日涨2.8%；多方看防火墙与数据中心需求，空方指FortiManager零日。"
+    "summary": "21日收195.13美元创新高、年内涨约146%；多方看营收与账单增长，空方指美银中性及FortiWeb漏洞。"
    },
    "pros": [
     "TD Cowen目标升至225",
-    "18日大涨8.76%",
-    "Q3营收增20.5%"
+    "年内涨约146%",
+    "账单增29%至23.4亿"
    ],
    "cons": [
-    "FortiManager遭利用",
-    "共识目标161低于现价",
+    "FortiWeb漏洞遭利用",
+    "美银中性目标190",
     "富国维持低配"
    ]
   },
@@ -235,16 +235,16 @@
     "bear": 3,
     "n": 30,
     "source": "Stocktwits",
-    "summary": "随CRWD及板块走高，18日涨6.43%；多方看换股价值随CRWD上升，空方关注律所调查与审批。"
+    "summary": "23日涨1.6%至288美元；多方看换股价值随CRWD上升，空方称已卖身难再涨、44家中23家给持有。"
    },
    "pros": [
     "1股换1.135股CRWD",
-    "Jefferies目标285"
+    "23日涨1.6%"
    ],
    "cons": [
     "多家律所调查并购",
-    "需股东及监管批准",
-    "最快FY2028下半年交割"
+    "44家中23家评级持有",
+    "需股东及监管批准"
    ]
   },
   "NET": {
@@ -275,7 +275,7 @@
     },
     {
      "k": "Fwd PER",
-     "v": "212.4x"
+     "v": "204.5x"
     },
     {
      "k": "PSR",
@@ -385,7 +385,7 @@
     },
     {
      "k": "Fwd PER",
-     "v": "75.0x"
+     "v": "71.5x"
     },
     {
      "k": "PSR",
@@ -393,13 +393,13 @@
     },
     {
      "k": "PBR",
-     "v": "8.3x"
+     "v": "10.1x"
     }
    ],
    "finNote": "最近 12 个月",
    "earningsDate": "2027-03-11",
    "sentiment": {
-    "bull": 10,
+    "bull": 9,
     "bear": 1,
     "n": 30,
     "source": "Stocktwits",
@@ -444,11 +444,11 @@
     },
     {
      "k": "PER",
-     "v": "125.3x"
+     "v": "102.9x"
     },
     {
      "k": "Fwd PER",
-     "v": "51.7x"
+     "v": "52.6x"
     },
     {
      "k": "PSR",
@@ -456,17 +456,17 @@
     },
     {
      "k": "PBR",
-     "v": "5.7x"
+     "v": "5.8x"
     }
    ],
    "finNote": "最近 12 个月",
    "earningsDate": "2027-03-03",
    "sentiment": {
-    "bull": 3,
+    "bull": 2,
     "bear": 2,
-    "n": 24,
+    "n": 15,
     "source": "Stocktwits",
-    "summary": "美银称网安迎黄金时代，18日大涨约5%；多方看AI代理身份需求，空方忧约53倍市盈率与CFO减持。"
+    "summary": "21日收224美元、年内涨约159%；多方看AI代理身份需求与看涨期权买盘，空方忧约53倍市盈率与CFO减持。"
    },
    "pros": [
     "年内涨约159%",
@@ -584,9 +584,9 @@
    "finNote": "最近 12 个月",
    "earningsDate": "2027-02-03",
    "sentiment": {
-    "bull": 3,
+    "bull": 1,
     "bear": 1,
-    "n": 14,
+    "n": 8,
     "source": "Stocktwits",
     "summary": "摩根大通目标升至65后逼近52周高点再回落；多方看AI漏洞激增，空方忧股价高于共识49.4。"
    },
@@ -649,7 +649,7 @@
    "sentiment": {
     "bull": 1,
     "bear": 0,
-    "n": 4,
+    "n": 3,
     "source": "Stocktwits",
     "summary": "18日随板块涨6.3%；多方看评级上调与全年指引上调，空方忧共识目标212低于现价与CEO减持。"
    },
@@ -710,9 +710,9 @@
    "finNote": "最近 12 个月",
    "earningsDate": "2027-02-10",
    "sentiment": {
-    "bull": 7,
+    "bull": 6,
     "bear": 0,
-    "n": 12,
+    "n": 10,
     "source": "Stocktwits",
     "summary": "18日涨6.8%创52周新高；多方看Q3超预期与私有化预期，空方忧营收下滑与共识目标约14。"
    },
@@ -771,18 +771,18 @@
    "sentiment": {
     "bull": 0,
     "bear": 0,
-    "n": 3,
+    "n": 4,
     "source": "Stocktwits",
-    "summary": "22日股东会高票通过Proofpoint每股49.75美元现金收购，8-K称预计年底前交割，尚未退市。"
+    "summary": "股东会通过Proofpoint每股49.75美元现金收购；24日为最后交易日，预计28日开盘前交割、29日停牌。"
    },
    "pros": [
     "每股49.75美元现金",
     "股东会高票通过"
    ],
    "cons": [
-    "交割前仍需监管批准",
+    "24日起已暂停交易",
     "上行空间封顶",
-    "交割后将退市"
+    "29日起停牌退市"
    ]
   },
   "CIBR": {
@@ -895,7 +895,7 @@
     "bear": 13,
     "n": 18,
     "source": "Yahoo!ファイナンス掲示板",
-    "summary": "揭示板未读到；21日涨4.7%后横盘，多方看股东优待与反弹，空方忧子公司停派股息及入侵频发。"
+    "summary": "揭示板未读到；24日集团宣布终止遭入侵的FX用云服务；多方看股东优待，空方忧子公司停息及入侵频发。"
    },
    "pros": [
     "20日全部服务器恢复",
@@ -905,7 +905,7 @@
    "cons": [
     "子公司下调利润停息",
     "两个月内多起入侵",
-    "入侵手法未公开"
+    "FX用云服务终止"
    ]
   },
   "4784.T": {
@@ -954,21 +954,20 @@
    "finNote": "最近 12 个月",
    "earningsDate": null,
    "sentiment": {
-    "bull": 16,
+    "bull": 9,
     "bear": 6,
-    "n": 22,
+    "n": 15,
     "source": "Yahoo!ファイナンス掲示板",
-    "summary": "揭示板未读到；下调净利40.7%并停派期末股息，22日跌4.1%；多方看服务恢复，空方忧特别损失。"
+    "summary": "揭示板未读到；24日宣布终止10月遭入侵的FX用云服务、用户数据无法返还；空方忧特别损失与停息。"
    },
    "pros": [
     "全部服务器已恢复",
-    "股价守住330日元",
     "已强化监控体制"
    ],
    "cons": [
     "净利预期降至35亿",
     "期末股息为0",
-    "数据仅恢复至12日"
+    "FX用云服务终止"
    ]
   },
   "3769.T": {
@@ -1060,7 +1059,7 @@
     },
     {
      "k": "PER",
-     "v": "33.5x"
+     "v": "34.8x"
     },
     {
      "k": "Fwd PER",
@@ -1082,9 +1081,9 @@
    "finNote": "最近 12 个月",
    "earningsDate": null,
    "sentiment": {
-    "bull": 23,
+    "bull": 22,
     "bear": 5,
-    "n": 28,
+    "n": 27,
     "source": "Yahoo!ファイナンス掲示板",
     "summary": "揭示板未读到；18-24日涨约22%原因未明；多方看PQC迁移支持，空方忧安心WP服务器泄露。"
    },
@@ -1418,7 +1417,7 @@
     },
     {
      "k": "PER",
-     "v": "4.8x"
+     "v": "4.9x"
     },
     {
      "k": "PSR",
@@ -1566,16 +1565,6 @@
  },
  "events": [
   {
-   "date": "2026-11-23",
-   "title": "CrowdStrike宣布以约439亿美元全股票收购Zscaler",
-   "type": "并购融资",
-   "url": "https://stocktwits.com/news-articles/markets/equity/crowdstrike-to-acquire-zscaler-for-43-9-b-in-all-stock-deal/cNbYCS4R9Sv",
-   "symbols": [
-    "CRWD",
-    "ZS"
-   ]
-  },
-  {
    "date": "2026-11-27",
    "title": "GMO Pepabo旗下Lolipop泄露约51.6万条客户信息，含明文密码",
    "type": "安全事件",
@@ -1584,13 +1573,6 @@
     "3633.T",
     "9449.T"
    ]
-  },
-  {
-   "date": "2026-12-09",
-   "title": "IIS漏洞NemesIIS（CVE-2026-142748）遭大规模利用",
-   "type": "安全事件",
-   "url": "https://csoonline.com/article/4258791/critical-microsoft-nemesiis-flaw-exploited-broadly-hours-after-patch.html",
-   "symbols": []
   },
   {
    "date": "2026-12-10",
@@ -1671,10 +1653,10 @@
    ]
   },
   {
-   "date": "2026-12-21",
-   "title": "Ivanti云端ITSM集成凭据遭滥用，平台全面暂停服务",
+   "date": "2026-12-18",
+   "title": "Barracuda邮件网关漏洞CVE-2026-151754遭在野利用",
    "type": "安全事件",
-   "url": "https://www.techtarget.com/news/ivanti-cloud-itsm-outage-continues-following-security-incident/886593/",
+   "url": "https://www.helpnetsecurity.com/2026/12/18/barracuda-esg-flaw-exploited-cve-2026-151754/",
    "symbols": []
   },
   {
@@ -1688,21 +1670,31 @@
    ]
   },
   {
-   "date": "2026-12-22",
-   "title": "Varonis股东会通过Proofpoint收购案，预计2026年底前交割",
-   "type": "并购融资",
-   "url": "https://www.sec.gov/Archives/edgar/data/0001361113/000121390026131948/ea0316198-8k_varonis.htm",
-   "symbols": [
-    "VRNS"
-   ]
-  },
-  {
    "date": "2026-12-23",
    "title": "据报Palo Alto收购AI渗透测试公司Terra Security",
    "type": "并购融资",
    "url": "https://www.drweb.de/palo-alto-terra-security-uebernahme/",
    "symbols": [
     "PANW"
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "title": "Varonis最后交易日，Proofpoint收购预计28日开盘前交割",
+   "type": "并购融资",
+   "url": "https://www.nasdaqtrader.com/TraderNews.aspx?id=ECA2026-985",
+   "symbols": [
+    "VRNS"
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "title": "GMO终止10月起因入侵停用的FX用云服务，用户数据无法返还",
+   "type": "安全事件",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261224de97202",
+   "symbols": [
+    "4784.T",
+    "9449.T"
    ]
   }
  ]
