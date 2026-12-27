@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-27 07:23 JST",
+ "generatedAt": "2026-12-28 07:20 JST",
  "stocks": {
   "CRWD": {
    "fin": [
@@ -110,8 +110,8 @@
    "finNote": "最近 12 个月",
    "earningsDate": "2027-02-16",
    "sentiment": {
-    "bull": 4,
-    "bear": 8,
+    "bull": 3,
+    "bear": 6,
     "n": 30,
     "source": "Stocktwits",
     "summary": "24日收500.95美元、首次收在500上方，年内涨约172%；多方看连续并购与ETF新高，空方指超买、成交清淡。"
@@ -232,9 +232,9 @@
    "finNote": "最近 12 个月",
    "earningsDate": "2027-02-25",
    "sentiment": {
-    "bull": 8,
+    "bull": 7,
     "bear": 2,
-    "n": 30,
+    "n": 29,
     "source": "Stocktwits",
     "summary": "24日收289.42美元、周内三连涨；多方看换股价值随CRWD上升，空方称已卖身难再涨、44家中23家给持有。"
    },
@@ -276,7 +276,7 @@
     },
     {
      "k": "Fwd PER",
-     "v": "212.4x"
+     "v": "204.5x"
     },
     {
      "k": "PSR",
@@ -290,7 +290,7 @@
    "finNote": "最近 12 个月",
    "earningsDate": "2027-02-09",
    "sentiment": {
-    "bull": 4,
+    "bull": 3,
     "bear": 1,
     "n": 30,
     "source": "Stocktwits",
@@ -386,7 +386,7 @@
     },
     {
      "k": "Fwd PER",
-     "v": "75.0x"
+     "v": "71.5x"
     },
     {
      "k": "PSR",
@@ -394,7 +394,7 @@
     },
     {
      "k": "PBR",
-     "v": "8.3x"
+     "v": "10.1x"
     }
    ],
    "finNote": "最近 12 个月",
@@ -445,11 +445,11 @@
     },
     {
      "k": "PER",
-     "v": "125.3x"
+     "v": "102.9x"
     },
     {
      "k": "Fwd PER",
-     "v": "51.7x"
+     "v": "52.6x"
     },
     {
      "k": "PSR",
@@ -457,7 +457,7 @@
     },
     {
      "k": "PBR",
-     "v": "5.7x"
+     "v": "5.8x"
     }
    ],
    "finNote": "最近 12 个月",
@@ -956,8 +956,8 @@
    "earningsDate": null,
    "sentiment": {
     "bull": 9,
-    "bear": 6,
-    "n": 15,
+    "bear": 5,
+    "n": 14,
     "source": "Yahoo!ファイナンス掲示板",
     "summary": "揭示板未读到；23日公布SD方案共享服务器与邮件遭入侵、部分凭据或外泄；空方忧特别损失与停息。"
    },
@@ -1022,8 +1022,8 @@
    "earningsDate": "2027-02-12",
    "sentiment": {
     "bull": 7,
-    "bear": 10,
-    "n": 17,
+    "bear": 6,
+    "n": 13,
     "source": "Yahoo!ファイナンス掲示板",
     "summary": "揭示板未读到；无个别新闻，25日收7954日元、周内窄幅震荡；多方看连续增收增益，空方忧EC放缓。"
    },
@@ -1060,7 +1060,7 @@
     },
     {
      "k": "PER",
-     "v": "33.5x"
+     "v": "34.8x"
     },
     {
      "k": "Fwd PER",
@@ -1082,9 +1082,9 @@
    "finNote": "最近 12 个月",
    "earningsDate": null,
    "sentiment": {
-    "bull": 23,
+    "bull": 22,
     "bear": 5,
-    "n": 28,
+    "n": 27,
     "source": "Yahoo!ファイナンス掲示板",
     "summary": "揭示板未读到；21-25日涨约13%至3280日元、原因未明；多方看PQC迁移支持，空方忧安心WP服务器泄露。"
    },
@@ -1420,7 +1420,7 @@
     },
     {
      "k": "PER",
-     "v": "4.8x"
+     "v": "4.9x"
     },
     {
      "k": "PSR",
@@ -1571,16 +1571,6 @@
  },
  "events": [
   {
-   "date": "2026-11-27",
-   "title": "GMO Pepabo旗下Lolipop泄露约51.6万条客户信息，含明文密码",
-   "type": "安全事件",
-   "url": "https://scan.netsecurity.ne.jp/article/2026/12/08/56989.html",
-   "symbols": [
-    "3633.T",
-    "9449.T"
-   ]
-  },
-  {
    "date": "2026-12-10",
    "title": "FortiManager与PAN-OS漏洞被CISA列为已遭利用",
    "type": "安全事件",
@@ -1629,13 +1619,6 @@
    ]
   },
   {
-   "date": "2026-12-16",
-   "title": "Cisco ASA/FTD满分漏洞CVE-2026-131524遭在野利用",
-   "type": "安全事件",
-   "url": "https://helpnetsecurity.com/2026/12/17/cve-2026-131524-cisco-firewalls-dos",
-   "symbols": []
-  },
-  {
    "date": "2026-12-17",
    "title": "Palo Alto宣布收购AI代理身份安全公司Clutch Security",
    "type": "并购融资",
@@ -1679,6 +1662,15 @@
    ]
   },
   {
+   "date": "2026-12-22",
+   "title": "Cloudflare称12月以来应急响应呼叫增约3000%，集中于测试与预览主机",
+   "type": "安全事件",
+   "url": "https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/",
+   "symbols": [
+    "NET"
+   ]
+  },
+  {
    "date": "2026-12-23",
    "title": "据报Palo Alto收购AI渗透测试公司Terra Security",
    "type": "并购融资",
@@ -1715,6 +1707,13 @@
     "FTNT",
     "PANW"
    ]
+  },
+  {
+   "date": "2026-12-25",
+   "title": "Coinbase披露平台漏洞致公司自有资金被盗，链上估算约8000万美元",
+   "type": "安全事件",
+   "url": "https://thecybersecguru.com/recap/the-cyber-sec-guru-weekly-recap-december-27-2026",
+   "symbols": []
   }
  ]
 }
