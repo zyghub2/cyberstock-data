@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-27 07:21 JST",
+ "updatedAt": "2026-12-28 07:25 JST",
  "stocks": {
   "CRWD": {
    "summary": "24日收259.64美元、周内三连涨；多方看AI攻击推动平台整合与ZS并购，空方嫌约40倍营收估值、CEO减持。",
@@ -317,16 +317,6 @@
  },
  "events": [
   {
-   "date": "2026-11-27",
-   "title": "GMO Pepabo旗下Lolipop泄露约51.6万条客户信息，含明文密码",
-   "type": "安全事件",
-   "url": "https://scan.netsecurity.ne.jp/article/2026/12/08/56989.html",
-   "symbols": [
-    "3633.T",
-    "9449.T"
-   ]
-  },
-  {
    "date": "2026-12-10",
    "title": "FortiManager与PAN-OS漏洞被CISA列为已遭利用",
    "type": "安全事件",
@@ -375,13 +365,6 @@
    ]
   },
   {
-   "date": "2026-12-16",
-   "title": "Cisco ASA/FTD满分漏洞CVE-2026-131524遭在野利用",
-   "type": "安全事件",
-   "url": "https://helpnetsecurity.com/2026/12/17/cve-2026-131524-cisco-firewalls-dos",
-   "symbols": []
-  },
-  {
    "date": "2026-12-17",
    "title": "Palo Alto宣布收购AI代理身份安全公司Clutch Security",
    "type": "并购融资",
@@ -425,6 +408,15 @@
    ]
   },
   {
+   "date": "2026-12-22",
+   "title": "Cloudflare称12月以来应急响应呼叫增约3000%，集中于测试与预览主机",
+   "type": "安全事件",
+   "url": "https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/",
+   "symbols": [
+    "NET"
+   ]
+  },
+  {
    "date": "2026-12-23",
    "title": "据报Palo Alto收购AI渗透测试公司Terra Security",
    "type": "并购融资",
@@ -461,6 +453,13 @@
     "FTNT",
     "PANW"
    ]
+  },
+  {
+   "date": "2026-12-25",
+   "title": "Coinbase披露平台漏洞致公司自有资金被盗，链上估算约8000万美元",
+   "type": "安全事件",
+   "url": "https://thecybersecguru.com/recap/the-cyber-sec-guru-weekly-recap-december-27-2026",
+   "symbols": []
   }
  ]
 }
