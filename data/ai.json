@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-28 07:25 JST",
+ "updatedAt": "2026-12-29 07:21 JST",
  "stocks": {
   "CRWD": {
    "summary": "24日收259.64美元、周内三连涨；多方看AI攻击推动平台整合与ZS并购，空方嫌约40倍营收估值、CEO减持。",
@@ -41,14 +41,14 @@
    ]
   },
   "ZS": {
-   "summary": "24日收289.42美元、周内三连涨；多方看换股价值随CRWD上升，空方称已卖身难再涨、44家中23家给持有。",
+   "summary": "28日收286.85美元、跌0.89%；多方看换股价值随CRWD上升，空方忧价格战压缩利润、已卖身难再涨。",
    "pros": [
     "1股换1.135股CRWD",
-    "24日收289.42美元"
+    "年内涨约31%"
    ],
    "cons": [
+    "28日跌0.89%",
     "多家律所调查并购",
-    "44家中23家评级持有",
     "需股东及监管批准"
    ]
   },
@@ -92,16 +92,16 @@
    ]
   },
   "OKTA": {
-   "summary": "24日收230.47美元、年内涨约160%；多方看AI代理身份需求，空方忧约52倍市盈率与CFO减持。",
+   "summary": "28日收228.39美元、跌0.9%，年内涨约160%；多方看AI代理身份需求，空方忧年末获利了结与约52倍市盈率。",
    "pros": [
     "年内涨约160%",
     "美银买入目标250",
     "新产品占预订约30%"
    ],
    "cons": [
+    "28日跌0.9%",
     "远期市盈率约52倍",
-    "CFO售约1180万美元",
-    "Q4增速放缓至10-11%"
+    "CFO售约1180万美元"
    ]
   },
   "CHKP": {
@@ -357,9 +357,9 @@
   },
   {
    "date": "2026-12-16",
-   "title": "FortiWeb漏洞CVE-2026-142383遭利用，补丁后后门仍在",
+   "title": "CISA一次新增22个已遭利用漏洞，含Cisco防火墙与FortiWeb",
    "type": "安全事件",
-   "url": "https://securityboulevard.com/2026/12/lava-security-tracks-fortiweb-cve-2026-142383-attacks-from-backdoor-admin-accounts-to-internal-apps/",
+   "url": "https://tech-insider.org/cisa-kev-22-exploited-flaws-dec-16-veeam-cisco-f5-sap-fortiweb/",
    "symbols": [
     "FTNT"
    ]
@@ -408,6 +408,13 @@
    ]
   },
   {
+   "date": "2026-12-21",
+   "title": "Arctic Wolf宣布收购AI使用管控公司RAD Security",
+   "type": "并购融资",
+   "url": "https://dealroom.co/news/183832-arctic-wolf-to-buy-rad-security-to-lock-down-enterprise-ai-agents/",
+   "symbols": []
+  },
+  {
    "date": "2026-12-22",
    "title": "Cloudflare称12月以来应急响应呼叫增约3000%，集中于测试与预览主机",
    "type": "安全事件",
@@ -442,16 +449,6 @@
    "symbols": [
     "4784.T",
     "9449.T"
-   ]
-  },
-  {
-   "date": "2026-12-24",
-   "title": "网安ETF CIBR、HACK、BUG创历史新高，FTNT、PANW同创新高",
-   "type": "其他",
-   "url": "https://stocktwits.com/news-articles/markets/equity/cibr-hack-bug-hit-record-highs-as-cybersecurity-rally-gains-steam-ftnt-panw-scale-new-peaks/cNdlGNvRaJN",
-   "symbols": [
-    "FTNT",
-    "PANW"
    ]
   },
   {
