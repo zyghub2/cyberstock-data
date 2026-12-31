@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-31 07:25 JST",
+ "generatedAt": "2026-12-31 10:56 JST",
  "stocks": {
   "CRWD": {
    "fin": [
@@ -47,8 +47,8 @@
    "finNote": "最近 12 个月",
    "earningsDate": "2027-03-02",
    "sentiment": {
-    "bull": 12,
-    "bear": 3,
+    "bull": 9,
+    "bear": 5,
     "n": 30,
     "source": "Stocktwits",
     "summary": "30日盘中涨逾6%逼近52周高，尾盘涨幅收窄至约3%；多方看Google遇袭与目标上调，空方嫌约168倍远期市盈率。"
@@ -111,7 +111,7 @@
    "earningsDate": "2027-02-16",
    "sentiment": {
     "bull": 4,
-    "bear": 6,
+    "bear": 3,
     "n": 30,
     "source": "Stocktwits",
     "summary": "30日盘中创新高531.9美元、尾盘涨约2.9%；多方看Jefferies目标550，空方指StoneX降级、增速放缓。"
@@ -159,7 +159,7 @@
     },
     {
      "k": "Fwd PER",
-     "v": "55.1x"
+     "v": "55.0x"
     },
     {
      "k": "PSR",
@@ -174,7 +174,7 @@
    "earningsDate": "2027-02-04",
    "sentiment": {
     "bull": 7,
-    "bear": 1,
+    "bear": 0,
     "n": 30,
     "source": "Stocktwits",
     "summary": "29日收208.01美元，30日盘中最高219、尾盘涨约2.6%；多方看Google遇袭利好防火墙，空方嫌估值约55倍。"
@@ -232,8 +232,8 @@
    "finNote": "最近 12 个月",
    "earningsDate": "2027-02-25",
    "sentiment": {
-    "bull": 5,
-    "bear": 4,
+    "bull": 10,
+    "bear": 5,
     "n": 30,
     "source": "Stocktwits",
     "summary": "29日收293.71美元，30日盘中涨约5.5%、尾盘约涨3%；多方看价差约1.8%，空方指交割或拖至2027下半年。"
@@ -277,7 +277,7 @@
     },
     {
      "k": "Fwd PER",
-     "v": "223.1x"
+     "v": "214.8x"
     },
     {
      "k": "PSR",
@@ -292,7 +292,7 @@
    "earningsDate": "2027-02-09",
    "sentiment": {
     "bull": 4,
-    "bear": 5,
+    "bear": 2,
     "n": 30,
     "source": "Stocktwits",
     "summary": "30日收涨约4.9%，盘中达428美元创新高；多方看七年期AI算力大单，空方嫌估值高、需先投约23亿美元设备。"
@@ -342,7 +342,7 @@
    "finNote": "最近 12 个月",
    "earningsDate": "2027-03-11",
    "sentiment": {
-    "bull": 7,
+    "bull": 6,
     "bear": 4,
     "n": 30,
     "source": "Stocktwits",
@@ -387,7 +387,7 @@
     },
     {
      "k": "Fwd PER",
-     "v": "85.5x"
+     "v": "81.5x"
     },
     {
      "k": "PSR",
@@ -395,14 +395,14 @@
     },
     {
      "k": "PBR",
-     "v": "9.4x"
+     "v": "11.5x"
     }
    ],
    "finNote": "最近 12 个月",
    "earningsDate": "2027-03-11",
    "sentiment": {
-    "bull": 8,
-    "bear": 4,
+    "bull": 12,
+    "bear": 3,
     "n": 30,
     "source": "Stocktwits",
     "summary": "30日收涨7.7%至39.41美元、创一年新高；多方看AI攻击推高防御需求，空方指仍亏损、内部人持续减持。"
@@ -446,11 +446,11 @@
     },
     {
      "k": "PER",
-     "v": "138.1x"
+     "v": "113.4x"
     },
     {
      "k": "Fwd PER",
-     "v": "57.0x"
+     "v": "58.0x"
     },
     {
      "k": "PSR",
@@ -458,7 +458,7 @@
     },
     {
      "k": "PBR",
-     "v": "6.3x"
+     "v": "6.4x"
     }
    ],
    "finNote": "最近 12 个月",
@@ -757,7 +757,7 @@
     },
     {
      "k": "Fwd PER",
-     "v": "121.1x"
+     "v": "125.4x"
     },
     {
      "k": "PSR",
@@ -999,7 +999,7 @@
     },
     {
      "k": "PER",
-     "v": "24.3x"
+     "v": "24.5x"
     },
     {
      "k": "Fwd PER",
@@ -1082,9 +1082,9 @@
    "finNote": "最近 12 个月",
    "earningsDate": null,
    "sentiment": {
-    "bull": 19,
+    "bull": 20,
     "bear": 5,
-    "n": 24,
+    "n": 25,
     "source": "Yahoo!ファイナンス掲示板",
     "summary": "揭示板未读到；无新公告，30日放量涨9.7%收3460日元、原因未明；多方看PQC题材，空方忧安心WP服务器泄露余波。"
    },
@@ -1479,7 +1479,7 @@
     },
     {
      "k": "PER",
-     "v": "15.5x"
+     "v": "16.0x"
     },
     {
      "k": "PSR",
@@ -1533,7 +1533,7 @@
     },
     {
      "k": "PER",
-     "v": "22.0x"
+     "v": "21.0x"
     },
     {
      "k": "PSR",
